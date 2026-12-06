@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: branch-insights
+  version: 1.0.0
+paths:
+  /v1/cash-drawers:
+    post:
+      operationId: createCashDrawer
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CashDrawer'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    CashDrawer:
+      type: object
+      properties:
+        id:
+          type: string
+        active:
+          type: boolean
+        reference:
+          type: string
+        note:
+          type: string
+        productCode:
+          type: string
+        accountId:
+          type: string
+        priority:
+          type: integer
+        channel:
+          type: string
+        externalId:
+          type: string
+        effectiveDate:
+          type: string
+        approvedBy:
+          type: string
+        ratePercent:
+          type: number
+        status:
+          type: string
+        region:
+          type: string
+        currency:
+          type: string
+        score:
+          type: integer
+        expiryDate:
+          type: string
+        attempts:
+          type: integer
+        dueDate:
+          type: string
+        feeAmount:
+          type: number
+        reasonCode:
+          type: string
+        branchCode:
+          type: string
+        createdAt:
+          type: string
+        amount:
+          type: number
+        customerId:
+          type: string
+        riskBand:
+          type: string
+        limitAmount:
+          type: number
+        updatedAt:
+          type: string
+        term:
+          type: integer

@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: insurance-store
+  version: 1.0.0
+paths:
+  /v1/premiums:
+    post:
+      operationId: createPremium
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Premium'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Premium:
+      type: object
+      properties:
+        id:
+          type: string
+        region:
+          type: string
+        dueDate:
+          type: string
+        score:
+          type: integer
+        note:
+          type: string
+        attempts:
+          type: integer
+        currency:
+          type: string
+        externalId:
+          type: string
+        accountId:
+          type: string
+        riskBand:
+          type: string
+        expiryDate:
+          type: string
+        customerId:
+          type: string
+        priority:
+          type: integer
+        ratePercent:
+          type: number
+        updatedAt:
+          type: string
+        reference:
+          type: string
+        limitAmount:
+          type: number
+        reasonCode:
+          type: string
+        active:
+          type: boolean
+        approvedBy:
+          type: string
+        effectiveDate:
+          type: string
+        amount:
+          type: number
+        channel:
+          type: string
+        status:
+          type: string
+        term:
+          type: integer
+        createdAt:
+          type: string
+        feeAmount:
+          type: number
+        branchCode:
+          type: string
+        productCode:
+          type: string

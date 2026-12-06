@@ -1,0 +1,4 @@
+[project]
+name = "fraud-insights-2"
+version = "1.5.0"
+requires-python = ">=3.12"

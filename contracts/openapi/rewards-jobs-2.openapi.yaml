@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: rewards-jobs-2
+  version: 1.0.0
+paths:
+  /v1/redemptions:
+    post:
+      operationId: createRedemption
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Redemption'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Redemption:
+      type: object
+      properties:
+        id:
+          type: string
+        branchCode:
+          type: string
+        currency:
+          type: string
+        reference:
+          type: string
+        createdAt:
+          type: string
+        feeAmount:
+          type: number
+        updatedAt:
+          type: string
+        region:
+          type: string
+        expiryDate:
+          type: string
+        note:
+          type: string
+        status:
+          type: string
+        limitAmount:
+          type: number
+        riskBand:
+          type: string
+        channel:
+          type: string
+        customerId:
+          type: string
+        externalId:
+          type: string
+        term:
+          type: integer
+        accountId:
+          type: string
+        ratePercent:
+          type: number
+        score:
+          type: integer
+        active:
+          type: boolean
+        amount:
+          type: number
+        approvedBy:
+          type: string
+        dueDate:
+          type: string
+        priority:
+          type: integer
+        attempts:
+          type: integer
+        reasonCode:
+          type: string
+        effectiveDate:
+          type: string
+        productCode:
+          type: string

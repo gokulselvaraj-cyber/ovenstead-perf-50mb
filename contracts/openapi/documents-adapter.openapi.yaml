@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: documents-adapter
+  version: 1.0.0
+paths:
+  /v1/retention-rules:
+    post:
+      operationId: createRetentionRule
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RetentionRule'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    RetentionRule:
+      type: object
+      properties:
+        id:
+          type: string
+        branchCode:
+          type: string
+        ratePercent:
+          type: number
+        accountId:
+          type: string
+        active:
+          type: boolean
+        note:
+          type: string
+        status:
+          type: string
+        attempts:
+          type: integer
+        dueDate:
+          type: string
+        reasonCode:
+          type: string
+        productCode:
+          type: string
+        reference:
+          type: string
+        feeAmount:
+          type: number
+        createdAt:
+          type: string
+        approvedBy:
+          type: string
+        updatedAt:
+          type: string
+        externalId:
+          type: string
+        channel:
+          type: string
+        term:
+          type: integer
+        amount:
+          type: number
+        riskBand:
+          type: string
+        priority:
+          type: integer
+        limitAmount:
+          type: number
+        region:
+          type: string
+        currency:
+          type: string
+        score:
+          type: integer
+        expiryDate:
+          type: string
+        effectiveDate:
+          type: string
+        customerId:
+          type: string

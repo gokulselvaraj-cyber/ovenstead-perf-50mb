@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: reconciliation-worker
+server:
+  port: 8080
+reconciliation:
+  page-size: 50

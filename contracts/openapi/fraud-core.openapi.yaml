@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fraud-core
+  version: 1.0.0
+paths:
+  /v1/alerts:
+    post:
+      operationId: createAlert
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Alert'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Alert:
+      type: object
+      properties:
+        id:
+          type: string
+        approvedBy:
+          type: string
+        feeAmount:
+          type: number
+        customerId:
+          type: string
+        createdAt:
+          type: string
+        currency:
+          type: string
+        limitAmount:
+          type: number
+        priority:
+          type: integer
+        riskBand:
+          type: string
+        region:
+          type: string
+        reference:
+          type: string
+        channel:
+          type: string
+        accountId:
+          type: string
+        score:
+          type: integer
+        updatedAt:
+          type: string
+        amount:
+          type: number
+        expiryDate:
+          type: string
+        attempts:
+          type: integer
+        reasonCode:
+          type: string
+        status:
+          type: string
+        productCode:
+          type: string
+        externalId:
+          type: string
+        effectiveDate:
+          type: string
+        dueDate:
+          type: string
+        term:
+          type: integer
+        branchCode:
+          type: string
+        active:
+          type: boolean
+        note:
+          type: string
+        ratePercent:
+          type: number

@@ -1,0 +1,32 @@
+package com.ovenstead.rewards.core2.repository;
+
+import com.ovenstead.rewards.core2.domain.Offer;
+import java.math.BigDecimal;
+import java.time.LocalDate;
+import java.util.List;
+import java.util.Optional;
+
+public interface OfferRepository {
+
+    Optional<Offer> findById(String id);
+
+    Offer save(Offer value);
+
+    List<Offer> findByEffectiveDate(LocalDate effectiveDate);
+    List<Offer> findByAccountId(String accountId);
+    List<Offer> findByApprovedBy(String approvedBy);
+    List<Offer> findByReasonCode(String reasonCode);
+    List<Offer> findByExternalId(String externalId);
+    List<Offer> findByBranchCode(String branchCode);
+    List<Offer> findByChannel(String channel);
+    List<Offer> findByDueDate(LocalDate dueDate);
+    List<Offer> findByRiskBand(String riskBand);
+    List<Offer> findByReference(String reference);
+    List<Offer> findByNote(String note);
+    List<Offer> findByRegion(String region);
+    List<Offer> findByCurrency(String currency);
+    List<Offer> findByCustomerId(String customerId);
+    List<Offer> findByProductCode(String productCode);
+    List<Offer> findByExpiryDate(LocalDate expiryDate);
+    List<Offer> findByStatus(String status);
+}

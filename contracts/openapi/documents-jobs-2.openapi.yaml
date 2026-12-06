@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: documents-jobs-2
+  version: 1.0.0
+paths:
+  /v1/documents:
+    post:
+      operationId: createDocument
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Document'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Document:
+      type: object
+      properties:
+        id:
+          type: string
+        status:
+          type: string
+        ratePercent:
+          type: number
+        attempts:
+          type: integer
+        currency:
+          type: string
+        effectiveDate:
+          type: string
+        riskBand:
+          type: string
+        region:
+          type: string
+        expiryDate:
+          type: string
+        score:
+          type: integer
+        branchCode:
+          type: string
+        feeAmount:
+          type: number
+        externalId:
+          type: string
+        reference:
+          type: string
+        approvedBy:
+          type: string
+        accountId:
+          type: string
+        updatedAt:
+          type: string
+        productCode:
+          type: string
+        dueDate:
+          type: string
+        note:
+          type: string
+        amount:
+          type: number
+        customerId:
+          type: string
+        term:
+          type: integer
+        priority:
+          type: integer
+        channel:
+          type: string
+        limitAmount:
+          type: number
+        active:
+          type: boolean
+        createdAt:
+          type: string
+        reasonCode:
+          type: string

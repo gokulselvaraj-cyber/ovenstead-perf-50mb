@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: onboarding-worker-3
+  version: 1.0.0
+paths:
+  /v1/referrals:
+    post:
+      operationId: createReferral
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Referral'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Referral:
+      type: object
+      properties:
+        id:
+          type: string
+        note:
+          type: string
+        updatedAt:
+          type: string
+        approvedBy:
+          type: string
+        externalId:
+          type: string
+        branchCode:
+          type: string
+        amount:
+          type: number
+        dueDate:
+          type: string
+        createdAt:
+          type: string
+        currency:
+          type: string
+        expiryDate:
+          type: string
+        reference:
+          type: string
+        term:
+          type: integer
+        customerId:
+          type: string
+        riskBand:
+          type: string
+        priority:
+          type: integer
+        status:
+          type: string
+        attempts:
+          type: integer
+        effectiveDate:
+          type: string
+        productCode:
+          type: string
+        ratePercent:
+          type: number
+        feeAmount:
+          type: number
+        active:
+          type: boolean
+        region:
+          type: string
+        reasonCode:
+          type: string
+        score:
+          type: integer
+        limitAmount:
+          type: number
+        channel:
+          type: string
+        accountId:
+          type: string

@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: collections-jobs
+  version: 1.0.0
+paths:
+  /v1/arrears:
+    post:
+      operationId: createArrear
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Arrear'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Arrear:
+      type: object
+      properties:
+        id:
+          type: string
+        status:
+          type: string
+        customerId:
+          type: string
+        priority:
+          type: integer
+        ratePercent:
+          type: number
+        attempts:
+          type: integer
+        region:
+          type: string
+        externalId:
+          type: string
+        accountId:
+          type: string
+        expiryDate:
+          type: string
+        channel:
+          type: string
+        reasonCode:
+          type: string
+        limitAmount:
+          type: number
+        score:
+          type: integer
+        updatedAt:
+          type: string
+        active:
+          type: boolean
+        dueDate:
+          type: string
+        currency:
+          type: string
+        note:
+          type: string
+        productCode:
+          type: string
+        feeAmount:
+          type: number
+        createdAt:
+          type: string
+        reference:
+          type: string
+        riskBand:
+          type: string
+        amount:
+          type: number
+        term:
+          type: integer
+        effectiveDate:
+          type: string
+        approvedBy:
+          type: string
+        branchCode:
+          type: string

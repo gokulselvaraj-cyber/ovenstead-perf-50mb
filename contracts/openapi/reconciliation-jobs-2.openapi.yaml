@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: reconciliation-jobs-2
+  version: 1.0.0
+paths:
+  /v1/adjustments:
+    post:
+      operationId: createAdjustment
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Adjustment'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Adjustment:
+      type: object
+      properties:
+        id:
+          type: string
+        amount:
+          type: number
+        region:
+          type: string
+        attempts:
+          type: integer
+        ratePercent:
+          type: number
+        currency:
+          type: string
+        dueDate:
+          type: string
+        expiryDate:
+          type: string
+        reference:
+          type: string
+        createdAt:
+          type: string
+        active:
+          type: boolean
+        externalId:
+          type: string
+        riskBand:
+          type: string
+        productCode:
+          type: string
+        reasonCode:
+          type: string
+        priority:
+          type: integer
+        branchCode:
+          type: string
+        approvedBy:
+          type: string
+        note:
+          type: string
+        accountId:
+          type: string
+        channel:
+          type: string
+        feeAmount:
+          type: number
+        updatedAt:
+          type: string
+        term:
+          type: integer
+        status:
+          type: string
+        limitAmount:
+          type: number
+        effectiveDate:
+          type: string
+        customerId:
+          type: string
+        score:
+          type: integer

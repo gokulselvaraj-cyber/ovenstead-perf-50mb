@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: documents-sync-3
+server:
+  port: 8080
+documents:
+  page-size: 100

@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: cards-portal-7
+  version: 1.0.0
+paths:
+  /v1/tokens:
+    post:
+      operationId: createToken
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Token'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Token:
+      type: object
+      properties:
+        id:
+          type: string
+        productCode:
+          type: string
+        ratePercent:
+          type: number
+        branchCode:
+          type: string
+        reasonCode:
+          type: string
+        amount:
+          type: number
+        attempts:
+          type: integer
+        reference:
+          type: string
+        updatedAt:
+          type: string
+        createdAt:
+          type: string
+        effectiveDate:
+          type: string
+        note:
+          type: string
+        region:
+          type: string
+        priority:
+          type: integer
+        limitAmount:
+          type: number
+        approvedBy:
+          type: string
+        term:
+          type: integer
+        currency:
+          type: string
+        customerId:
+          type: string
+        accountId:
+          type: string
+        active:
+          type: boolean
+        channel:
+          type: string
+        dueDate:
+          type: string
+        status:
+          type: string
+        externalId:
+          type: string
+        score:
+          type: integer
+        riskBand:
+          type: string
+        feeAmount:
+          type: number
+        expiryDate:
+          type: string

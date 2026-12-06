@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: collections-portal
+  version: 1.0.0
+paths:
+  /v1/write-offs:
+    post:
+      operationId: createWriteOff
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/WriteOff'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    WriteOff:
+      type: object
+      properties:
+        id:
+          type: string
+        customerId:
+          type: string
+        dueDate:
+          type: string
+        riskBand:
+          type: string
+        reasonCode:
+          type: string
+        active:
+          type: boolean
+        productCode:
+          type: string
+        effectiveDate:
+          type: string
+        limitAmount:
+          type: number
+        feeAmount:
+          type: number
+        expiryDate:
+          type: string
+        term:
+          type: integer
+        attempts:
+          type: integer
+        branchCode:
+          type: string
+        priority:
+          type: integer
+        reference:
+          type: string
+        channel:
+          type: string
+        externalId:
+          type: string
+        status:
+          type: string
+        region:
+          type: string
+        ratePercent:
+          type: number
+        note:
+          type: string
+        amount:
+          type: number
+        currency:
+          type: string
+        updatedAt:
+          type: string
+        approvedBy:
+          type: string
+        createdAt:
+          type: string
+        accountId:
+          type: string
+        score:
+          type: integer

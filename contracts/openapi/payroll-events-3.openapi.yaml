@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: payroll-events-3
+  version: 1.0.0
+paths:
+  /v1/deductions:
+    post:
+      operationId: createDeduction
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Deduction'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Deduction:
+      type: object
+      properties:
+        id:
+          type: string
+        productCode:
+          type: string
+        effectiveDate:
+          type: string
+        customerId:
+          type: string
+        channel:
+          type: string
+        score:
+          type: integer
+        externalId:
+          type: string
+        attempts:
+          type: integer
+        status:
+          type: string
+        dueDate:
+          type: string
+        ratePercent:
+          type: number
+        note:
+          type: string
+        accountId:
+          type: string
+        region:
+          type: string
+        currency:
+          type: string
+        riskBand:
+          type: string
+        term:
+          type: integer
+        approvedBy:
+          type: string
+        reference:
+          type: string
+        expiryDate:
+          type: string
+        active:
+          type: boolean
+        branchCode:
+          type: string
+        limitAmount:
+          type: number
+        createdAt:
+          type: string
+        priority:
+          type: integer
+        feeAmount:
+          type: number
+        updatedAt:
+          type: string
+        reasonCode:
+          type: string
+        amount:
+          type: number

@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: treasury-sync-3
+  version: 1.0.0
+paths:
+  /v1/counterpartys:
+    post:
+      operationId: createCounterparty
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Counterparty'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Counterparty:
+      type: object
+      properties:
+        id:
+          type: string
+        productCode:
+          type: string
+        dueDate:
+          type: string
+        active:
+          type: boolean
+        score:
+          type: integer
+        priority:
+          type: integer
+        amount:
+          type: number
+        feeAmount:
+          type: number
+        channel:
+          type: string
+        riskBand:
+          type: string
+        term:
+          type: integer
+        accountId:
+          type: string
+        branchCode:
+          type: string
+        region:
+          type: string
+        approvedBy:
+          type: string
+        ratePercent:
+          type: number
+        customerId:
+          type: string
+        createdAt:
+          type: string
+        status:
+          type: string
+        limitAmount:
+          type: number
+        attempts:
+          type: integer
+        note:
+          type: string
+        reasonCode:
+          type: string
+        currency:
+          type: string
+        reference:
+          type: string
+        expiryDate:
+          type: string
+        updatedAt:
+          type: string
+        effectiveDate:
+          type: string
+        externalId:
+          type: string

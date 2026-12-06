@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: payroll-sync
+server:
+  port: 8080
+payroll:
+  page-size: 20

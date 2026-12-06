@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: branch-portal
+  version: 1.0.0
+paths:
+  /v1/queues:
+    post:
+      operationId: createQueue
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Queue'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Queue:
+      type: object
+      properties:
+        id:
+          type: string
+        createdAt:
+          type: string
+        region:
+          type: string
+        customerId:
+          type: string
+        expiryDate:
+          type: string
+        active:
+          type: boolean
+        externalId:
+          type: string
+        reference:
+          type: string
+        note:
+          type: string
+        score:
+          type: integer
+        limitAmount:
+          type: number
+        accountId:
+          type: string
+        riskBand:
+          type: string
+        updatedAt:
+          type: string
+        feeAmount:
+          type: number
+        channel:
+          type: string
+        priority:
+          type: integer
+        productCode:
+          type: string
+        status:
+          type: string
+        attempts:
+          type: integer
+        currency:
+          type: string
+        branchCode:
+          type: string
+        term:
+          type: integer
+        amount:
+          type: number
+        dueDate:
+          type: string
+        ratePercent:
+          type: number
+        reasonCode:
+          type: string
+        approvedBy:
+          type: string
+        effectiveDate:
+          type: string

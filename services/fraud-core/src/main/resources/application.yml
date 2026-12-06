@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: fraud-core
+server:
+  port: 8080
+fraud:
+  page-size: 50

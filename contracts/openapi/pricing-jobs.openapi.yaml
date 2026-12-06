@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: pricing-jobs
+  version: 1.0.0
+paths:
+  /v1/bundles:
+    post:
+      operationId: createBundle
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Bundle'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Bundle:
+      type: object
+      properties:
+        id:
+          type: string
+        riskBand:
+          type: string
+        priority:
+          type: integer
+        term:
+          type: integer
+        feeAmount:
+          type: number
+        updatedAt:
+          type: string
+        reference:
+          type: string
+        active:
+          type: boolean
+        currency:
+          type: string
+        score:
+          type: integer
+        ratePercent:
+          type: number
+        attempts:
+          type: integer
+        productCode:
+          type: string
+        status:
+          type: string
+        reasonCode:
+          type: string
+        createdAt:
+          type: string
+        effectiveDate:
+          type: string
+        approvedBy:
+          type: string
+        branchCode:
+          type: string
+        expiryDate:
+          type: string
+        externalId:
+          type: string
+        limitAmount:
+          type: number
+        amount:
+          type: number
+        dueDate:
+          type: string
+        note:
+          type: string
+        customerId:
+          type: string
+        accountId:
+          type: string
+        channel:
+          type: string
+        region:
+          type: string

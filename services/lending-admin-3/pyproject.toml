@@ -1,0 +1,4 @@
+[project]
+name = "lending-admin-3"
+version = "1.18.0"
+requires-python = ">=3.12"

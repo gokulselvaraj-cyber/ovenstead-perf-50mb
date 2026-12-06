@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fx-events-2
+  version: 1.0.0
+paths:
+  /v1/currency-pairs:
+    post:
+      operationId: createCurrencyPair
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CurrencyPair'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    CurrencyPair:
+      type: object
+      properties:
+        id:
+          type: string
+        updatedAt:
+          type: string
+        score:
+          type: integer
+        currency:
+          type: string
+        status:
+          type: string
+        approvedBy:
+          type: string
+        riskBand:
+          type: string
+        externalId:
+          type: string
+        expiryDate:
+          type: string
+        dueDate:
+          type: string
+        channel:
+          type: string
+        reference:
+          type: string
+        ratePercent:
+          type: number
+        productCode:
+          type: string
+        attempts:
+          type: integer
+        term:
+          type: integer
+        accountId:
+          type: string
+        branchCode:
+          type: string
+        effectiveDate:
+          type: string
+        feeAmount:
+          type: number
+        note:
+          type: string
+        customerId:
+          type: string
+        priority:
+          type: integer
+        active:
+          type: boolean
+        amount:
+          type: number
+        createdAt:
+          type: string
+        reasonCode:
+          type: string
+        region:
+          type: string
+        limitAmount:
+          type: number

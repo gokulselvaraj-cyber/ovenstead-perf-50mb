@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fraud-portal-2
+  version: 1.0.0
+paths:
+  /v1/alerts:
+    post:
+      operationId: createAlert
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Alert'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Alert:
+      type: object
+      properties:
+        id:
+          type: string
+        reference:
+          type: string
+        priority:
+          type: integer
+        accountId:
+          type: string
+        term:
+          type: integer
+        ratePercent:
+          type: number
+        note:
+          type: string
+        riskBand:
+          type: string
+        dueDate:
+          type: string
+        branchCode:
+          type: string
+        limitAmount:
+          type: number
+        status:
+          type: string
+        currency:
+          type: string
+        customerId:
+          type: string
+        effectiveDate:
+          type: string
+        score:
+          type: integer
+        externalId:
+          type: string
+        createdAt:
+          type: string
+        updatedAt:
+          type: string
+        productCode:
+          type: string
+        region:
+          type: string
+        reasonCode:
+          type: string
+        amount:
+          type: number
+        attempts:
+          type: integer
+        active:
+          type: boolean
+        approvedBy:
+          type: string
+        expiryDate:
+          type: string
+        feeAmount:
+          type: number
+        channel:
+          type: string

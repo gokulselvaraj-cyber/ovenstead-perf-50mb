@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: insurance-api
+  version: 1.0.0
+paths:
+  /v1/claims:
+    post:
+      operationId: createClaim
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Claim'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Claim:
+      type: object
+      properties:
+        id:
+          type: string
+        status:
+          type: string
+        accountId:
+          type: string
+        channel:
+          type: string
+        createdAt:
+          type: string
+        priority:
+          type: integer
+        productCode:
+          type: string
+        customerId:
+          type: string
+        branchCode:
+          type: string
+        region:
+          type: string
+        approvedBy:
+          type: string
+        dueDate:
+          type: string
+        reasonCode:
+          type: string
+        note:
+          type: string
+        riskBand:
+          type: string
+        ratePercent:
+          type: number
+        amount:
+          type: number
+        currency:
+          type: string
+        score:
+          type: integer
+        effectiveDate:
+          type: string
+        attempts:
+          type: integer
+        term:
+          type: integer
+        feeAmount:
+          type: number
+        externalId:
+          type: string
+        active:
+          type: boolean
+        reference:
+          type: string
+        limitAmount:
+          type: number
+        expiryDate:
+          type: string
+        updatedAt:
+          type: string

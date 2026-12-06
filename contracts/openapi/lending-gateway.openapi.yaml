@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: lending-gateway
+  version: 1.0.0
+paths:
+  /v1/repayments:
+    post:
+      operationId: createRepayment
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Repayment'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Repayment:
+      type: object
+      properties:
+        id:
+          type: string
+        active:
+          type: boolean
+        amount:
+          type: number
+        externalId:
+          type: string
+        effectiveDate:
+          type: string
+        riskBand:
+          type: string
+        createdAt:
+          type: string
+        score:
+          type: integer
+        term:
+          type: integer
+        limitAmount:
+          type: number
+        accountId:
+          type: string
+        dueDate:
+          type: string
+        region:
+          type: string
+        productCode:
+          type: string
+        reasonCode:
+          type: string
+        note:
+          type: string
+        branchCode:
+          type: string
+        status:
+          type: string
+        currency:
+          type: string
+        feeAmount:
+          type: number
+        attempts:
+          type: integer
+        expiryDate:
+          type: string
+        customerId:
+          type: string
+        reference:
+          type: string
+        ratePercent:
+          type: number
+        updatedAt:
+          type: string
+        approvedBy:
+          type: string
+        priority:
+          type: integer
+        channel:
+          type: string

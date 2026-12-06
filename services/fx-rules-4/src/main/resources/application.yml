@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: fx-rules-4
+server:
+  port: 8080
+fx:
+  page-size: 50

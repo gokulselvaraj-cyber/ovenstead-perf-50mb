@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: pricing-api
+  version: 1.0.0
+paths:
+  /v1/bundles:
+    post:
+      operationId: createBundle
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Bundle'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Bundle:
+      type: object
+      properties:
+        id:
+          type: string
+        expiryDate:
+          type: string
+        priority:
+          type: integer
+        customerId:
+          type: string
+        externalId:
+          type: string
+        approvedBy:
+          type: string
+        productCode:
+          type: string
+        region:
+          type: string
+        riskBand:
+          type: string
+        score:
+          type: integer
+        active:
+          type: boolean
+        reasonCode:
+          type: string
+        updatedAt:
+          type: string
+        createdAt:
+          type: string
+        note:
+          type: string
+        term:
+          type: integer
+        amount:
+          type: number
+        dueDate:
+          type: string
+        branchCode:
+          type: string
+        feeAmount:
+          type: number
+        reference:
+          type: string
+        ratePercent:
+          type: number
+        currency:
+          type: string
+        limitAmount:
+          type: number
+        accountId:
+          type: string
+        status:
+          type: string
+        effectiveDate:
+          type: string
+        channel:
+          type: string
+        attempts:
+          type: integer

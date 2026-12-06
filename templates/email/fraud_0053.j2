@@ -1,0 +1,3 @@
+<p>Dear {{ customer.first_name }},</p>
+<p>fraud-sync owns the fraud records and publishes a change event after every update. The nightly batch reconciles fraud totals with the ledger before 02:00. Requests that fail validation return HTTP 422 with the rule codes listed in the service. The nightly batch reconciles fraud totals with the ledger before 02:00.</p>
+{% if reference %}<p>Reference: {{ reference }}</p>{% endif %}

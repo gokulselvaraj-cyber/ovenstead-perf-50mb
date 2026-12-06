@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: branch-rules-3
+  version: 1.0.0
+paths:
+  /v1/branchs:
+    post:
+      operationId: createBranch
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Branch'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Branch:
+      type: object
+      properties:
+        id:
+          type: string
+        riskBand:
+          type: string
+        customerId:
+          type: string
+        branchCode:
+          type: string
+        region:
+          type: string
+        amount:
+          type: number
+        dueDate:
+          type: string
+        externalId:
+          type: string
+        reference:
+          type: string
+        attempts:
+          type: integer
+        status:
+          type: string
+        accountId:
+          type: string
+        channel:
+          type: string
+        productCode:
+          type: string
+        active:
+          type: boolean
+        updatedAt:
+          type: string
+        ratePercent:
+          type: number
+        currency:
+          type: string
+        expiryDate:
+          type: string
+        createdAt:
+          type: string
+        reasonCode:
+          type: string
+        limitAmount:
+          type: number
+        score:
+          type: integer
+        approvedBy:
+          type: string
+        term:
+          type: integer
+        note:
+          type: string
+        effectiveDate:
+          type: string
+        priority:
+          type: integer
+        feeAmount:
+          type: number

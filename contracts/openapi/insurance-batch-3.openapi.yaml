@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: insurance-batch-3
+  version: 1.0.0
+paths:
+  /v1/claims:
+    post:
+      operationId: createClaim
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Claim'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Claim:
+      type: object
+      properties:
+        id:
+          type: string
+        feeAmount:
+          type: number
+        externalId:
+          type: string
+        region:
+          type: string
+        createdAt:
+          type: string
+        channel:
+          type: string
+        productCode:
+          type: string
+        limitAmount:
+          type: number
+        score:
+          type: integer
+        note:
+          type: string
+        riskBand:
+          type: string
+        branchCode:
+          type: string
+        reference:
+          type: string
+        updatedAt:
+          type: string
+        expiryDate:
+          type: string
+        amount:
+          type: number
+        currency:
+          type: string
+        active:
+          type: boolean
+        customerId:
+          type: string
+        approvedBy:
+          type: string
+        ratePercent:
+          type: number
+        priority:
+          type: integer
+        accountId:
+          type: string
+        reasonCode:
+          type: string
+        term:
+          type: integer
+        effectiveDate:
+          type: string
+        status:
+          type: string
+        attempts:
+          type: integer
+        dueDate:
+          type: string

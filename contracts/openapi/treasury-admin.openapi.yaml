@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: treasury-admin
+  version: 1.0.0
+paths:
+  /v1/cash-forecasts:
+    post:
+      operationId: createCashForecast
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CashForecast'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    CashForecast:
+      type: object
+      properties:
+        id:
+          type: string
+        attempts:
+          type: integer
+        term:
+          type: integer
+        expiryDate:
+          type: string
+        ratePercent:
+          type: number
+        priority:
+          type: integer
+        accountId:
+          type: string
+        channel:
+          type: string
+        reasonCode:
+          type: string
+        riskBand:
+          type: string
+        updatedAt:
+          type: string
+        currency:
+          type: string
+        reference:
+          type: string
+        approvedBy:
+          type: string
+        status:
+          type: string
+        dueDate:
+          type: string
+        amount:
+          type: number
+        region:
+          type: string
+        productCode:
+          type: string
+        createdAt:
+          type: string
+        externalId:
+          type: string
+        active:
+          type: boolean
+        note:
+          type: string
+        score:
+          type: integer
+        branchCode:
+          type: string
+        limitAmount:
+          type: number
+        effectiveDate:
+          type: string
+        customerId:
+          type: string
+        feeAmount:
+          type: number

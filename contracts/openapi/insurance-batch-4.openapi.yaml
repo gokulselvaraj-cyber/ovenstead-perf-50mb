@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: insurance-batch-4
+  version: 1.0.0
+paths:
+  /v1/premiums:
+    post:
+      operationId: createPremium
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Premium'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Premium:
+      type: object
+      properties:
+        id:
+          type: string
+        priority:
+          type: integer
+        ratePercent:
+          type: number
+        riskBand:
+          type: string
+        status:
+          type: string
+        score:
+          type: integer
+        currency:
+          type: string
+        attempts:
+          type: integer
+        region:
+          type: string
+        createdAt:
+          type: string
+        updatedAt:
+          type: string
+        reasonCode:
+          type: string
+        productCode:
+          type: string
+        channel:
+          type: string
+        amount:
+          type: number
+        branchCode:
+          type: string
+        dueDate:
+          type: string
+        active:
+          type: boolean
+        effectiveDate:
+          type: string
+        customerId:
+          type: string
+        externalId:
+          type: string
+        accountId:
+          type: string
+        reference:
+          type: string
+        approvedBy:
+          type: string
+        expiryDate:
+          type: string
+        note:
+          type: string
+        term:
+          type: integer
+        feeAmount:
+          type: number
+        limitAmount:
+          type: number

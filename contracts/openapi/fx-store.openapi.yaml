@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fx-store
+  version: 1.0.0
+paths:
+  /v1/confirmations:
+    post:
+      operationId: createConfirmation
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Confirmation'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Confirmation:
+      type: object
+      properties:
+        id:
+          type: string
+        riskBand:
+          type: string
+        active:
+          type: boolean
+        expiryDate:
+          type: string
+        note:
+          type: string
+        region:
+          type: string
+        customerId:
+          type: string
+        term:
+          type: integer
+        amount:
+          type: number
+        updatedAt:
+          type: string
+        createdAt:
+          type: string
+        reasonCode:
+          type: string
+        status:
+          type: string
+        reference:
+          type: string
+        dueDate:
+          type: string
+        attempts:
+          type: integer
+        productCode:
+          type: string
+        priority:
+          type: integer
+        ratePercent:
+          type: number
+        accountId:
+          type: string
+        feeAmount:
+          type: number
+        approvedBy:
+          type: string
+        channel:
+          type: string
+        branchCode:
+          type: string
+        score:
+          type: integer
+        externalId:
+          type: string
+        effectiveDate:
+          type: string
+        limitAmount:
+          type: number
+        currency:
+          type: string

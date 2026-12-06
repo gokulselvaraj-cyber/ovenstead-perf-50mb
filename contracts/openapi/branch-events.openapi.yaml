@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: branch-events
+  version: 1.0.0
+paths:
+  /v1/appointments:
+    post:
+      operationId: createAppointment
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Appointment'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Appointment:
+      type: object
+      properties:
+        id:
+          type: string
+        accountId:
+          type: string
+        dueDate:
+          type: string
+        ratePercent:
+          type: number
+        createdAt:
+          type: string
+        reasonCode:
+          type: string
+        reference:
+          type: string
+        externalId:
+          type: string
+        score:
+          type: integer
+        feeAmount:
+          type: number
+        branchCode:
+          type: string
+        note:
+          type: string
+        updatedAt:
+          type: string
+        priority:
+          type: integer
+        status:
+          type: string
+        approvedBy:
+          type: string
+        effectiveDate:
+          type: string
+        customerId:
+          type: string
+        limitAmount:
+          type: number
+        expiryDate:
+          type: string
+        productCode:
+          type: string
+        currency:
+          type: string
+        riskBand:
+          type: string
+        amount:
+          type: number
+        term:
+          type: integer
+        attempts:
+          type: integer
+        region:
+          type: string
+        channel:
+          type: string
+        active:
+          type: boolean

@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: collections-rules
+  version: 1.0.0
+paths:
+  /v1/plans:
+    post:
+      operationId: createPlan
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Plan'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Plan:
+      type: object
+      properties:
+        id:
+          type: string
+        updatedAt:
+          type: string
+        ratePercent:
+          type: number
+        region:
+          type: string
+        currency:
+          type: string
+        feeAmount:
+          type: number
+        reasonCode:
+          type: string
+        active:
+          type: boolean
+        riskBand:
+          type: string
+        branchCode:
+          type: string
+        channel:
+          type: string
+        externalId:
+          type: string
+        status:
+          type: string
+        customerId:
+          type: string
+        score:
+          type: integer
+        limitAmount:
+          type: number
+        productCode:
+          type: string
+        createdAt:
+          type: string
+        dueDate:
+          type: string
+        amount:
+          type: number
+        note:
+          type: string
+        expiryDate:
+          type: string
+        accountId:
+          type: string
+        approvedBy:
+          type: string
+        priority:
+          type: integer
+        attempts:
+          type: integer
+        effectiveDate:
+          type: string
+        term:
+          type: integer
+        reference:
+          type: string

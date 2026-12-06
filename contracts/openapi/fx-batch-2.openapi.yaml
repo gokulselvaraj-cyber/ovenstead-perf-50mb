@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fx-batch-2
+  version: 1.0.0
+paths:
+  /v1/fx-quotes:
+    post:
+      operationId: createFxQuote
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/FxQuote'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    FxQuote:
+      type: object
+      properties:
+        id:
+          type: string
+        externalId:
+          type: string
+        productCode:
+          type: string
+        accountId:
+          type: string
+        limitAmount:
+          type: number
+        createdAt:
+          type: string
+        priority:
+          type: integer
+        channel:
+          type: string
+        updatedAt:
+          type: string
+        reference:
+          type: string
+        reasonCode:
+          type: string
+        term:
+          type: integer
+        branchCode:
+          type: string
+        attempts:
+          type: integer
+        region:
+          type: string
+        note:
+          type: string
+        expiryDate:
+          type: string
+        approvedBy:
+          type: string
+        customerId:
+          type: string
+        ratePercent:
+          type: number
+        dueDate:
+          type: string
+        riskBand:
+          type: string
+        feeAmount:
+          type: number
+        amount:
+          type: number
+        effectiveDate:
+          type: string
+        active:
+          type: boolean
+        currency:
+          type: string
+        score:
+          type: integer
+        status:
+          type: string

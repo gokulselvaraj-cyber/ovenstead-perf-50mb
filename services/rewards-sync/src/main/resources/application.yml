@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: rewards-sync
+server:
+  port: 8080
+rewards:
+  page-size: 20

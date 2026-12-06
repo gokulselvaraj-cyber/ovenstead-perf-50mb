@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: mortgages-worker
+  version: 1.0.0
+paths:
+  /v1/products:
+    post:
+      operationId: createProduct
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Product'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Product:
+      type: object
+      properties:
+        id:
+          type: string
+        score:
+          type: integer
+        currency:
+          type: string
+        externalId:
+          type: string
+        feeAmount:
+          type: number
+        ratePercent:
+          type: number
+        active:
+          type: boolean
+        riskBand:
+          type: string
+        priority:
+          type: integer
+        region:
+          type: string
+        updatedAt:
+          type: string
+        approvedBy:
+          type: string
+        limitAmount:
+          type: number
+        productCode:
+          type: string
+        accountId:
+          type: string
+        effectiveDate:
+          type: string
+        note:
+          type: string
+        createdAt:
+          type: string
+        dueDate:
+          type: string
+        expiryDate:
+          type: string
+        term:
+          type: integer
+        amount:
+          type: number
+        reference:
+          type: string
+        reasonCode:
+          type: string
+        status:
+          type: string
+        customerId:
+          type: string
+        branchCode:
+          type: string
+        attempts:
+          type: integer
+        channel:
+          type: string

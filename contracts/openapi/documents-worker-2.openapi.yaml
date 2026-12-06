@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: documents-worker-2
+  version: 1.0.0
+paths:
+  /v1/signatures:
+    post:
+      operationId: createSignature
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Signature'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Signature:
+      type: object
+      properties:
+        id:
+          type: string
+        term:
+          type: integer
+        feeAmount:
+          type: number
+        score:
+          type: integer
+        externalId:
+          type: string
+        channel:
+          type: string
+        active:
+          type: boolean
+        region:
+          type: string
+        dueDate:
+          type: string
+        reasonCode:
+          type: string
+        limitAmount:
+          type: number
+        updatedAt:
+          type: string
+        ratePercent:
+          type: number
+        productCode:
+          type: string
+        createdAt:
+          type: string
+        customerId:
+          type: string
+        accountId:
+          type: string
+        currency:
+          type: string
+        branchCode:
+          type: string
+        reference:
+          type: string
+        note:
+          type: string
+        attempts:
+          type: integer
+        riskBand:
+          type: string
+        amount:
+          type: number
+        priority:
+          type: integer
+        approvedBy:
+          type: string
+        status:
+          type: string
+        expiryDate:
+          type: string
+        effectiveDate:
+          type: string

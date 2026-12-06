@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: reporting-sync-2
+  version: 1.0.0
+paths:
+  /v1/reports:
+    post:
+      operationId: createReport
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Report'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Report:
+      type: object
+      properties:
+        id:
+          type: string
+        approvedBy:
+          type: string
+        amount:
+          type: number
+        customerId:
+          type: string
+        externalId:
+          type: string
+        active:
+          type: boolean
+        dueDate:
+          type: string
+        region:
+          type: string
+        reasonCode:
+          type: string
+        note:
+          type: string
+        priority:
+          type: integer
+        term:
+          type: integer
+        status:
+          type: string
+        limitAmount:
+          type: number
+        productCode:
+          type: string
+        channel:
+          type: string
+        riskBand:
+          type: string
+        ratePercent:
+          type: number
+        feeAmount:
+          type: number
+        branchCode:
+          type: string
+        createdAt:
+          type: string
+        updatedAt:
+          type: string
+        attempts:
+          type: integer
+        currency:
+          type: string
+        score:
+          type: integer
+        effectiveDate:
+          type: string
+        reference:
+          type: string
+        expiryDate:
+          type: string
+        accountId:
+          type: string

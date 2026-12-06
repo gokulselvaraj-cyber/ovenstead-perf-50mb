@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: documents-gateway
+  version: 1.0.0
+paths:
+  /v1/templates:
+    post:
+      operationId: createTemplate
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Template'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Template:
+      type: object
+      properties:
+        id:
+          type: string
+        updatedAt:
+          type: string
+        region:
+          type: string
+        note:
+          type: string
+        expiryDate:
+          type: string
+        accountId:
+          type: string
+        reference:
+          type: string
+        customerId:
+          type: string
+        dueDate:
+          type: string
+        active:
+          type: boolean
+        term:
+          type: integer
+        currency:
+          type: string
+        feeAmount:
+          type: number
+        score:
+          type: integer
+        attempts:
+          type: integer
+        priority:
+          type: integer
+        externalId:
+          type: string
+        createdAt:
+          type: string
+        channel:
+          type: string
+        effectiveDate:
+          type: string
+        riskBand:
+          type: string
+        amount:
+          type: number
+        approvedBy:
+          type: string
+        limitAmount:
+          type: number
+        branchCode:
+          type: string
+        productCode:
+          type: string
+        ratePercent:
+          type: number
+        status:
+          type: string
+        reasonCode:
+          type: string

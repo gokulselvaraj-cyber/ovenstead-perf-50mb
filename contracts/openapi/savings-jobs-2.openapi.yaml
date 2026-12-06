@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: savings-jobs-2
+  version: 1.0.0
+paths:
+  /v1/withdrawals:
+    post:
+      operationId: createWithdrawal
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Withdrawal'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Withdrawal:
+      type: object
+      properties:
+        id:
+          type: string
+        priority:
+          type: integer
+        reference:
+          type: string
+        ratePercent:
+          type: number
+        limitAmount:
+          type: number
+        amount:
+          type: number
+        externalId:
+          type: string
+        term:
+          type: integer
+        currency:
+          type: string
+        score:
+          type: integer
+        productCode:
+          type: string
+        feeAmount:
+          type: number
+        note:
+          type: string
+        createdAt:
+          type: string
+        region:
+          type: string
+        status:
+          type: string
+        expiryDate:
+          type: string
+        accountId:
+          type: string
+        reasonCode:
+          type: string
+        attempts:
+          type: integer
+        branchCode:
+          type: string
+        effectiveDate:
+          type: string
+        channel:
+          type: string
+        approvedBy:
+          type: string
+        customerId:
+          type: string
+        dueDate:
+          type: string
+        active:
+          type: boolean
+        riskBand:
+          type: string
+        updatedAt:
+          type: string

@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: cards-portal-5
+  version: 1.0.0
+paths:
+  /v1/chargebacks:
+    post:
+      operationId: createChargeback
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Chargeback'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Chargeback:
+      type: object
+      properties:
+        id:
+          type: string
+        status:
+          type: string
+        branchCode:
+          type: string
+        amount:
+          type: number
+        createdAt:
+          type: string
+        externalId:
+          type: string
+        approvedBy:
+          type: string
+        accountId:
+          type: string
+        attempts:
+          type: integer
+        productCode:
+          type: string
+        dueDate:
+          type: string
+        updatedAt:
+          type: string
+        feeAmount:
+          type: number
+        riskBand:
+          type: string
+        score:
+          type: integer
+        note:
+          type: string
+        channel:
+          type: string
+        reasonCode:
+          type: string
+        priority:
+          type: integer
+        limitAmount:
+          type: number
+        effectiveDate:
+          type: string
+        currency:
+          type: string
+        ratePercent:
+          type: number
+        active:
+          type: boolean
+        customerId:
+          type: string
+        reference:
+          type: string
+        region:
+          type: string
+        expiryDate:
+          type: string
+        term:
+          type: integer

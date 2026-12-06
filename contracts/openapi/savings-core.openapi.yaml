@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: savings-core
+  version: 1.0.0
+paths:
+  /v1/rate-changes:
+    post:
+      operationId: createRateChange
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RateChange'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    RateChange:
+      type: object
+      properties:
+        id:
+          type: string
+        approvedBy:
+          type: string
+        createdAt:
+          type: string
+        score:
+          type: integer
+        dueDate:
+          type: string
+        status:
+          type: string
+        ratePercent:
+          type: number
+        currency:
+          type: string
+        effectiveDate:
+          type: string
+        attempts:
+          type: integer
+        region:
+          type: string
+        feeAmount:
+          type: number
+        accountId:
+          type: string
+        updatedAt:
+          type: string
+        priority:
+          type: integer
+        externalId:
+          type: string
+        note:
+          type: string
+        productCode:
+          type: string
+        riskBand:
+          type: string
+        branchCode:
+          type: string
+        limitAmount:
+          type: number
+        reference:
+          type: string
+        amount:
+          type: number
+        term:
+          type: integer
+        customerId:
+          type: string
+        expiryDate:
+          type: string
+        channel:
+          type: string
+        active:
+          type: boolean
+        reasonCode:
+          type: string

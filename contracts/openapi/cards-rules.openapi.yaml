@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: cards-rules
+  version: 1.0.0
+paths:
+  /v1/authorisations:
+    post:
+      operationId: createAuthorisation
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Authorisation'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Authorisation:
+      type: object
+      properties:
+        id:
+          type: string
+        feeAmount:
+          type: number
+        accountId:
+          type: string
+        externalId:
+          type: string
+        ratePercent:
+          type: number
+        productCode:
+          type: string
+        dueDate:
+          type: string
+        riskBand:
+          type: string
+        currency:
+          type: string
+        createdAt:
+          type: string
+        channel:
+          type: string
+        term:
+          type: integer
+        status:
+          type: string
+        note:
+          type: string
+        approvedBy:
+          type: string
+        effectiveDate:
+          type: string
+        branchCode:
+          type: string
+        expiryDate:
+          type: string
+        limitAmount:
+          type: number
+        attempts:
+          type: integer
+        customerId:
+          type: string
+        region:
+          type: string
+        updatedAt:
+          type: string
+        reasonCode:
+          type: string
+        score:
+          type: integer
+        active:
+          type: boolean
+        reference:
+          type: string
+        priority:
+          type: integer
+        amount:
+          type: number

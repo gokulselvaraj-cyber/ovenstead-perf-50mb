@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: treasury-insights
+  version: 1.0.0
+paths:
+  /v1/placements:
+    post:
+      operationId: createPlacement
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Placement'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Placement:
+      type: object
+      properties:
+        id:
+          type: string
+        dueDate:
+          type: string
+        branchCode:
+          type: string
+        riskBand:
+          type: string
+        approvedBy:
+          type: string
+        term:
+          type: integer
+        priority:
+          type: integer
+        productCode:
+          type: string
+        channel:
+          type: string
+        reasonCode:
+          type: string
+        region:
+          type: string
+        effectiveDate:
+          type: string
+        externalId:
+          type: string
+        amount:
+          type: number
+        createdAt:
+          type: string
+        attempts:
+          type: integer
+        accountId:
+          type: string
+        customerId:
+          type: string
+        currency:
+          type: string
+        feeAmount:
+          type: number
+        reference:
+          type: string
+        active:
+          type: boolean
+        limitAmount:
+          type: number
+        note:
+          type: string
+        updatedAt:
+          type: string
+        ratePercent:
+          type: number
+        status:
+          type: string
+        expiryDate:
+          type: string
+        score:
+          type: integer

@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: documents-worker-2
+server:
+  port: 8080
+documents:
+  page-size: 100

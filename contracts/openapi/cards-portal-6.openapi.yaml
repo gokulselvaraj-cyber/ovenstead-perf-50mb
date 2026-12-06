@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: cards-portal-6
+  version: 1.0.0
+paths:
+  /v1/settlements:
+    post:
+      operationId: createSettlement
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Settlement'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Settlement:
+      type: object
+      properties:
+        id:
+          type: string
+        channel:
+          type: string
+        reference:
+          type: string
+        dueDate:
+          type: string
+        ratePercent:
+          type: number
+        attempts:
+          type: integer
+        expiryDate:
+          type: string
+        region:
+          type: string
+        approvedBy:
+          type: string
+        priority:
+          type: integer
+        updatedAt:
+          type: string
+        productCode:
+          type: string
+        effectiveDate:
+          type: string
+        active:
+          type: boolean
+        reasonCode:
+          type: string
+        accountId:
+          type: string
+        score:
+          type: integer
+        amount:
+          type: number
+        branchCode:
+          type: string
+        externalId:
+          type: string
+        riskBand:
+          type: string
+        customerId:
+          type: string
+        feeAmount:
+          type: number
+        term:
+          type: integer
+        limitAmount:
+          type: number
+        status:
+          type: string
+        currency:
+          type: string
+        createdAt:
+          type: string
+        note:
+          type: string

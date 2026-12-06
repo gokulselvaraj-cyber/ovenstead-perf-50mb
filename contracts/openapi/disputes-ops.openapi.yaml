@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: disputes-ops
+  version: 1.0.0
+paths:
+  /v1/resolutions:
+    post:
+      operationId: createResolution
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Resolution'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Resolution:
+      type: object
+      properties:
+        id:
+          type: string
+        channel:
+          type: string
+        reference:
+          type: string
+        expiryDate:
+          type: string
+        riskBand:
+          type: string
+        term:
+          type: integer
+        branchCode:
+          type: string
+        priority:
+          type: integer
+        ratePercent:
+          type: number
+        productCode:
+          type: string
+        note:
+          type: string
+        effectiveDate:
+          type: string
+        externalId:
+          type: string
+        status:
+          type: string
+        customerId:
+          type: string
+        feeAmount:
+          type: number
+        reasonCode:
+          type: string
+        accountId:
+          type: string
+        score:
+          type: integer
+        updatedAt:
+          type: string
+        currency:
+          type: string
+        amount:
+          type: number
+        limitAmount:
+          type: number
+        active:
+          type: boolean
+        attempts:
+          type: integer
+        region:
+          type: string
+        approvedBy:
+          type: string
+        createdAt:
+          type: string
+        dueDate:
+          type: string

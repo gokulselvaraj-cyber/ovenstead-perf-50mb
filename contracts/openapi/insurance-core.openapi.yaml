@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: insurance-core
+  version: 1.0.0
+paths:
+  /v1/policys:
+    post:
+      operationId: createPolicy
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Policy'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Policy:
+      type: object
+      properties:
+        id:
+          type: string
+        priority:
+          type: integer
+        createdAt:
+          type: string
+        currency:
+          type: string
+        dueDate:
+          type: string
+        feeAmount:
+          type: number
+        term:
+          type: integer
+        reference:
+          type: string
+        active:
+          type: boolean
+        updatedAt:
+          type: string
+        branchCode:
+          type: string
+        note:
+          type: string
+        region:
+          type: string
+        amount:
+          type: number
+        channel:
+          type: string
+        productCode:
+          type: string
+        ratePercent:
+          type: number
+        riskBand:
+          type: string
+        status:
+          type: string
+        limitAmount:
+          type: number
+        accountId:
+          type: string
+        customerId:
+          type: string
+        reasonCode:
+          type: string
+        expiryDate:
+          type: string
+        attempts:
+          type: integer
+        score:
+          type: integer
+        effectiveDate:
+          type: string
+        externalId:
+          type: string
+        approvedBy:
+          type: string

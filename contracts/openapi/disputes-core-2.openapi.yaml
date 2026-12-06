@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: disputes-core-2
+  version: 1.0.0
+paths:
+  /v1/evidences:
+    post:
+      operationId: createEvidence
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Evidence'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Evidence:
+      type: object
+      properties:
+        id:
+          type: string
+        riskBand:
+          type: string
+        attempts:
+          type: integer
+        feeAmount:
+          type: number
+        term:
+          type: integer
+        priority:
+          type: integer
+        note:
+          type: string
+        dueDate:
+          type: string
+        accountId:
+          type: string
+        active:
+          type: boolean
+        amount:
+          type: number
+        region:
+          type: string
+        ratePercent:
+          type: number
+        createdAt:
+          type: string
+        branchCode:
+          type: string
+        externalId:
+          type: string
+        currency:
+          type: string
+        approvedBy:
+          type: string
+        updatedAt:
+          type: string
+        customerId:
+          type: string
+        productCode:
+          type: string
+        channel:
+          type: string
+        reasonCode:
+          type: string
+        expiryDate:
+          type: string
+        limitAmount:
+          type: number
+        reference:
+          type: string
+        effectiveDate:
+          type: string
+        score:
+          type: integer
+        status:
+          type: string

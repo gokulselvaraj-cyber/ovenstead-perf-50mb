@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: insurance-api-3
+server:
+  port: 8080
+insurance:
+  page-size: 20

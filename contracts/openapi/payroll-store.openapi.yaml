@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: payroll-store
+  version: 1.0.0
+paths:
+  /v1/deductions:
+    post:
+      operationId: createDeduction
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Deduction'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Deduction:
+      type: object
+      properties:
+        id:
+          type: string
+        status:
+          type: string
+        accountId:
+          type: string
+        expiryDate:
+          type: string
+        attempts:
+          type: integer
+        limitAmount:
+          type: number
+        active:
+          type: boolean
+        customerId:
+          type: string
+        channel:
+          type: string
+        term:
+          type: integer
+        feeAmount:
+          type: number
+        reference:
+          type: string
+        note:
+          type: string
+        region:
+          type: string
+        approvedBy:
+          type: string
+        priority:
+          type: integer
+        externalId:
+          type: string
+        score:
+          type: integer
+        effectiveDate:
+          type: string
+        createdAt:
+          type: string
+        currency:
+          type: string
+        dueDate:
+          type: string
+        amount:
+          type: number
+        reasonCode:
+          type: string
+        riskBand:
+          type: string
+        productCode:
+          type: string
+        branchCode:
+          type: string
+        updatedAt:
+          type: string
+        ratePercent:
+          type: number

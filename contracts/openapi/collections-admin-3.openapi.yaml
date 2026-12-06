@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: collections-admin-3
+  version: 1.0.0
+paths:
+  /v1/contact-attempts:
+    post:
+      operationId: createContactAttempt
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ContactAttempt'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    ContactAttempt:
+      type: object
+      properties:
+        id:
+          type: string
+        dueDate:
+          type: string
+        score:
+          type: integer
+        productCode:
+          type: string
+        active:
+          type: boolean
+        attempts:
+          type: integer
+        approvedBy:
+          type: string
+        reasonCode:
+          type: string
+        feeAmount:
+          type: number
+        riskBand:
+          type: string
+        term:
+          type: integer
+        region:
+          type: string
+        expiryDate:
+          type: string
+        branchCode:
+          type: string
+        reference:
+          type: string
+        currency:
+          type: string
+        effectiveDate:
+          type: string
+        updatedAt:
+          type: string
+        ratePercent:
+          type: number
+        status:
+          type: string
+        limitAmount:
+          type: number
+        note:
+          type: string
+        externalId:
+          type: string
+        createdAt:
+          type: string
+        customerId:
+          type: string
+        priority:
+          type: integer
+        amount:
+          type: number
+        accountId:
+          type: string
+        channel:
+          type: string

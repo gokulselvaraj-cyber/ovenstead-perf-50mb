@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: onboarding-gateway
+  version: 1.0.0
+paths:
+  /v1/referrals:
+    post:
+      operationId: createReferral
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Referral'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Referral:
+      type: object
+      properties:
+        id:
+          type: string
+        riskBand:
+          type: string
+        currency:
+          type: string
+        active:
+          type: boolean
+        score:
+          type: integer
+        status:
+          type: string
+        productCode:
+          type: string
+        term:
+          type: integer
+        amount:
+          type: number
+        limitAmount:
+          type: number
+        ratePercent:
+          type: number
+        priority:
+          type: integer
+        attempts:
+          type: integer
+        feeAmount:
+          type: number
+        expiryDate:
+          type: string
+        reference:
+          type: string
+        updatedAt:
+          type: string
+        accountId:
+          type: string
+        approvedBy:
+          type: string
+        region:
+          type: string
+        dueDate:
+          type: string
+        externalId:
+          type: string
+        effectiveDate:
+          type: string
+        reasonCode:
+          type: string
+        customerId:
+          type: string
+        createdAt:
+          type: string
+        channel:
+          type: string
+        note:
+          type: string
+        branchCode:
+          type: string

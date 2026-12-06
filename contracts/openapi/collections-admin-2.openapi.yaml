@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: collections-admin-2
+  version: 1.0.0
+paths:
+  /v1/plans:
+    post:
+      operationId: createPlan
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Plan'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Plan:
+      type: object
+      properties:
+        id:
+          type: string
+        term:
+          type: integer
+        region:
+          type: string
+        externalId:
+          type: string
+        accountId:
+          type: string
+        channel:
+          type: string
+        score:
+          type: integer
+        reference:
+          type: string
+        attempts:
+          type: integer
+        priority:
+          type: integer
+        customerId:
+          type: string
+        productCode:
+          type: string
+        dueDate:
+          type: string
+        expiryDate:
+          type: string
+        riskBand:
+          type: string
+        active:
+          type: boolean
+        currency:
+          type: string
+        reasonCode:
+          type: string
+        feeAmount:
+          type: number
+        ratePercent:
+          type: number
+        status:
+          type: string
+        effectiveDate:
+          type: string
+        limitAmount:
+          type: number
+        amount:
+          type: number
+        createdAt:
+          type: string
+        branchCode:
+          type: string
+        updatedAt:
+          type: string
+        approvedBy:
+          type: string
+        note:
+          type: string

@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: documents-gateway-4
+  version: 1.0.0
+paths:
+  /v1/retention-rules:
+    post:
+      operationId: createRetentionRule
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RetentionRule'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    RetentionRule:
+      type: object
+      properties:
+        id:
+          type: string
+        note:
+          type: string
+        attempts:
+          type: integer
+        feeAmount:
+          type: number
+        active:
+          type: boolean
+        branchCode:
+          type: string
+        customerId:
+          type: string
+        ratePercent:
+          type: number
+        externalId:
+          type: string
+        accountId:
+          type: string
+        productCode:
+          type: string
+        riskBand:
+          type: string
+        limitAmount:
+          type: number
+        priority:
+          type: integer
+        status:
+          type: string
+        effectiveDate:
+          type: string
+        term:
+          type: integer
+        channel:
+          type: string
+        createdAt:
+          type: string
+        approvedBy:
+          type: string
+        amount:
+          type: number
+        currency:
+          type: string
+        reasonCode:
+          type: string
+        dueDate:
+          type: string
+        reference:
+          type: string
+        expiryDate:
+          type: string
+        score:
+          type: integer
+        region:
+          type: string
+        updatedAt:
+          type: string

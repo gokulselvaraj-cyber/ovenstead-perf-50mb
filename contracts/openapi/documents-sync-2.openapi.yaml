@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: documents-sync-2
+  version: 1.0.0
+paths:
+  /v1/signatures:
+    post:
+      operationId: createSignature
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Signature'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Signature:
+      type: object
+      properties:
+        id:
+          type: string
+        score:
+          type: integer
+        priority:
+          type: integer
+        riskBand:
+          type: string
+        active:
+          type: boolean
+        reasonCode:
+          type: string
+        reference:
+          type: string
+        amount:
+          type: number
+        effectiveDate:
+          type: string
+        approvedBy:
+          type: string
+        limitAmount:
+          type: number
+        status:
+          type: string
+        expiryDate:
+          type: string
+        customerId:
+          type: string
+        productCode:
+          type: string
+        region:
+          type: string
+        dueDate:
+          type: string
+        updatedAt:
+          type: string
+        externalId:
+          type: string
+        attempts:
+          type: integer
+        currency:
+          type: string
+        createdAt:
+          type: string
+        branchCode:
+          type: string
+        feeAmount:
+          type: number
+        accountId:
+          type: string
+        ratePercent:
+          type: number
+        term:
+          type: integer
+        channel:
+          type: string
+        note:
+          type: string

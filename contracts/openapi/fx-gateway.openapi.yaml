@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fx-gateway
+  version: 1.0.0
+paths:
+  /v1/nettings:
+    post:
+      operationId: createNetting
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Netting'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Netting:
+      type: object
+      properties:
+        id:
+          type: string
+        amount:
+          type: number
+        dueDate:
+          type: string
+        ratePercent:
+          type: number
+        accountId:
+          type: string
+        status:
+          type: string
+        term:
+          type: integer
+        riskBand:
+          type: string
+        branchCode:
+          type: string
+        reasonCode:
+          type: string
+        effectiveDate:
+          type: string
+        customerId:
+          type: string
+        note:
+          type: string
+        priority:
+          type: integer
+        active:
+          type: boolean
+        feeAmount:
+          type: number
+        approvedBy:
+          type: string
+        channel:
+          type: string
+        attempts:
+          type: integer
+        currency:
+          type: string
+        createdAt:
+          type: string
+        reference:
+          type: string
+        externalId:
+          type: string
+        productCode:
+          type: string
+        region:
+          type: string
+        updatedAt:
+          type: string
+        expiryDate:
+          type: string
+        limitAmount:
+          type: number
+        score:
+          type: integer

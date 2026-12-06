@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fx-adapter-3
+  version: 1.0.0
+paths:
+  /v1/fx-trades:
+    post:
+      operationId: createFxTrade
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/FxTrade'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    FxTrade:
+      type: object
+      properties:
+        id:
+          type: string
+        active:
+          type: boolean
+        effectiveDate:
+          type: string
+        expiryDate:
+          type: string
+        branchCode:
+          type: string
+        attempts:
+          type: integer
+        dueDate:
+          type: string
+        feeAmount:
+          type: number
+        reasonCode:
+          type: string
+        priority:
+          type: integer
+        productCode:
+          type: string
+        ratePercent:
+          type: number
+        note:
+          type: string
+        riskBand:
+          type: string
+        customerId:
+          type: string
+        createdAt:
+          type: string
+        channel:
+          type: string
+        accountId:
+          type: string
+        reference:
+          type: string
+        region:
+          type: string
+        term:
+          type: integer
+        updatedAt:
+          type: string
+        status:
+          type: string
+        currency:
+          type: string
+        approvedBy:
+          type: string
+        externalId:
+          type: string
+        limitAmount:
+          type: number
+        amount:
+          type: number
+        score:
+          type: integer

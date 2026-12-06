@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: cards-api-4
+  version: 1.0.0
+paths:
+  /v1/tokens:
+    post:
+      operationId: createToken
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Token'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Token:
+      type: object
+      properties:
+        id:
+          type: string
+        attempts:
+          type: integer
+        createdAt:
+          type: string
+        note:
+          type: string
+        limitAmount:
+          type: number
+        expiryDate:
+          type: string
+        updatedAt:
+          type: string
+        customerId:
+          type: string
+        riskBand:
+          type: string
+        active:
+          type: boolean
+        effectiveDate:
+          type: string
+        dueDate:
+          type: string
+        term:
+          type: integer
+        reasonCode:
+          type: string
+        amount:
+          type: number
+        productCode:
+          type: string
+        branchCode:
+          type: string
+        ratePercent:
+          type: number
+        externalId:
+          type: string
+        status:
+          type: string
+        channel:
+          type: string
+        accountId:
+          type: string
+        currency:
+          type: string
+        reference:
+          type: string
+        score:
+          type: integer
+        feeAmount:
+          type: number
+        approvedBy:
+          type: string
+        priority:
+          type: integer
+        region:
+          type: string

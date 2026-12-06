@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: pricing-insights-2
+  version: 1.0.0
+paths:
+  /v1/price-books:
+    post:
+      operationId: createPriceBook
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PriceBook'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    PriceBook:
+      type: object
+      properties:
+        id:
+          type: string
+        effectiveDate:
+          type: string
+        region:
+          type: string
+        attempts:
+          type: integer
+        priority:
+          type: integer
+        externalId:
+          type: string
+        currency:
+          type: string
+        amount:
+          type: number
+        note:
+          type: string
+        term:
+          type: integer
+        active:
+          type: boolean
+        accountId:
+          type: string
+        productCode:
+          type: string
+        expiryDate:
+          type: string
+        score:
+          type: integer
+        createdAt:
+          type: string
+        riskBand:
+          type: string
+        feeAmount:
+          type: number
+        customerId:
+          type: string
+        dueDate:
+          type: string
+        ratePercent:
+          type: number
+        branchCode:
+          type: string
+        reasonCode:
+          type: string
+        status:
+          type: string
+        approvedBy:
+          type: string
+        channel:
+          type: string
+        updatedAt:
+          type: string
+        limitAmount:
+          type: number
+        reference:
+          type: string

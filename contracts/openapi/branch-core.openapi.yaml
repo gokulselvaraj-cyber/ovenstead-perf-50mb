@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: branch-core
+  version: 1.0.0
+paths:
+  /v1/queues:
+    post:
+      operationId: createQueue
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Queue'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Queue:
+      type: object
+      properties:
+        id:
+          type: string
+        branchCode:
+          type: string
+        region:
+          type: string
+        dueDate:
+          type: string
+        currency:
+          type: string
+        accountId:
+          type: string
+        score:
+          type: integer
+        active:
+          type: boolean
+        note:
+          type: string
+        term:
+          type: integer
+        updatedAt:
+          type: string
+        feeAmount:
+          type: number
+        priority:
+          type: integer
+        amount:
+          type: number
+        approvedBy:
+          type: string
+        expiryDate:
+          type: string
+        channel:
+          type: string
+        status:
+          type: string
+        ratePercent:
+          type: number
+        reference:
+          type: string
+        customerId:
+          type: string
+        reasonCode:
+          type: string
+        attempts:
+          type: integer
+        productCode:
+          type: string
+        externalId:
+          type: string
+        riskBand:
+          type: string
+        limitAmount:
+          type: number
+        effectiveDate:
+          type: string
+        createdAt:
+          type: string

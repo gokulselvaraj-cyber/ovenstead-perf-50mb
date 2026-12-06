@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: payroll-portal
+  version: 1.0.0
+paths:
+  /v1/employers:
+    post:
+      operationId: createEmployer
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Employer'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Employer:
+      type: object
+      properties:
+        id:
+          type: string
+        amount:
+          type: number
+        score:
+          type: integer
+        expiryDate:
+          type: string
+        productCode:
+          type: string
+        externalId:
+          type: string
+        reference:
+          type: string
+        branchCode:
+          type: string
+        attempts:
+          type: integer
+        channel:
+          type: string
+        status:
+          type: string
+        accountId:
+          type: string
+        approvedBy:
+          type: string
+        priority:
+          type: integer
+        currency:
+          type: string
+        ratePercent:
+          type: number
+        riskBand:
+          type: string
+        dueDate:
+          type: string
+        reasonCode:
+          type: string
+        region:
+          type: string
+        effectiveDate:
+          type: string
+        active:
+          type: boolean
+        customerId:
+          type: string
+        note:
+          type: string
+        updatedAt:
+          type: string
+        term:
+          type: integer
+        limitAmount:
+          type: number
+        createdAt:
+          type: string
+        feeAmount:
+          type: number

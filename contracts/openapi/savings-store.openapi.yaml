@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: savings-store
+  version: 1.0.0
+paths:
+  /v1/withdrawals:
+    post:
+      operationId: createWithdrawal
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Withdrawal'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Withdrawal:
+      type: object
+      properties:
+        id:
+          type: string
+        effectiveDate:
+          type: string
+        feeAmount:
+          type: number
+        region:
+          type: string
+        attempts:
+          type: integer
+        reference:
+          type: string
+        customerId:
+          type: string
+        approvedBy:
+          type: string
+        term:
+          type: integer
+        channel:
+          type: string
+        note:
+          type: string
+        riskBand:
+          type: string
+        reasonCode:
+          type: string
+        accountId:
+          type: string
+        expiryDate:
+          type: string
+        externalId:
+          type: string
+        amount:
+          type: number
+        active:
+          type: boolean
+        dueDate:
+          type: string
+        priority:
+          type: integer
+        limitAmount:
+          type: number
+        branchCode:
+          type: string
+        ratePercent:
+          type: number
+        score:
+          type: integer
+        currency:
+          type: string
+        updatedAt:
+          type: string
+        productCode:
+          type: string
+        createdAt:
+          type: string
+        status:
+          type: string

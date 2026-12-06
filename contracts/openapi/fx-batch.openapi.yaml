@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fx-batch
+  version: 1.0.0
+paths:
+  /v1/confirmations:
+    post:
+      operationId: createConfirmation
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Confirmation'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Confirmation:
+      type: object
+      properties:
+        id:
+          type: string
+        externalId:
+          type: string
+        riskBand:
+          type: string
+        expiryDate:
+          type: string
+        accountId:
+          type: string
+        updatedAt:
+          type: string
+        branchCode:
+          type: string
+        limitAmount:
+          type: number
+        productCode:
+          type: string
+        customerId:
+          type: string
+        term:
+          type: integer
+        feeAmount:
+          type: number
+        createdAt:
+          type: string
+        effectiveDate:
+          type: string
+        channel:
+          type: string
+        status:
+          type: string
+        reasonCode:
+          type: string
+        region:
+          type: string
+        ratePercent:
+          type: number
+        active:
+          type: boolean
+        priority:
+          type: integer
+        attempts:
+          type: integer
+        currency:
+          type: string
+        score:
+          type: integer
+        dueDate:
+          type: string
+        approvedBy:
+          type: string
+        reference:
+          type: string
+        amount:
+          type: number
+        note:
+          type: string

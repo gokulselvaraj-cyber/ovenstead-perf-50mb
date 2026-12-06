@@ -1,0 +1,4 @@
+[project]
+name = "pricing-core-2"
+version = "1.16.0"
+requires-python = ">=3.12"

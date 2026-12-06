@@ -1,0 +1,11 @@
+{
+  "name": "@retail/cards-jobs-2",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "4.19.2"
+  }
+}

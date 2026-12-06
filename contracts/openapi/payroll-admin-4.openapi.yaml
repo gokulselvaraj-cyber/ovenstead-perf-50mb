@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: payroll-admin-4
+  version: 1.0.0
+paths:
+  /v1/pay-runs:
+    post:
+      operationId: createPayRun
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PayRun'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    PayRun:
+      type: object
+      properties:
+        id:
+          type: string
+        approvedBy:
+          type: string
+        productCode:
+          type: string
+        reasonCode:
+          type: string
+        currency:
+          type: string
+        customerId:
+          type: string
+        amount:
+          type: number
+        accountId:
+          type: string
+        dueDate:
+          type: string
+        channel:
+          type: string
+        active:
+          type: boolean
+        term:
+          type: integer
+        createdAt:
+          type: string
+        branchCode:
+          type: string
+        score:
+          type: integer
+        expiryDate:
+          type: string
+        riskBand:
+          type: string
+        reference:
+          type: string
+        updatedAt:
+          type: string
+        externalId:
+          type: string
+        limitAmount:
+          type: number
+        effectiveDate:
+          type: string
+        attempts:
+          type: integer
+        priority:
+          type: integer
+        status:
+          type: string
+        feeAmount:
+          type: number
+        region:
+          type: string
+        ratePercent:
+          type: number
+        note:
+          type: string

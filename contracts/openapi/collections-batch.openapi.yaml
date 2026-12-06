@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: collections-batch
+  version: 1.0.0
+paths:
+  /v1/promise-to-pays:
+    post:
+      operationId: createPromiseToPay
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PromiseToPay'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    PromiseToPay:
+      type: object
+      properties:
+        id:
+          type: string
+        channel:
+          type: string
+        branchCode:
+          type: string
+        active:
+          type: boolean
+        limitAmount:
+          type: number
+        currency:
+          type: string
+        productCode:
+          type: string
+        reference:
+          type: string
+        priority:
+          type: integer
+        amount:
+          type: number
+        dueDate:
+          type: string
+        score:
+          type: integer
+        createdAt:
+          type: string
+        updatedAt:
+          type: string
+        status:
+          type: string
+        reasonCode:
+          type: string
+        approvedBy:
+          type: string
+        accountId:
+          type: string
+        riskBand:
+          type: string
+        note:
+          type: string
+        region:
+          type: string
+        effectiveDate:
+          type: string
+        ratePercent:
+          type: number
+        attempts:
+          type: integer
+        externalId:
+          type: string
+        term:
+          type: integer
+        feeAmount:
+          type: number
+        customerId:
+          type: string
+        expiryDate:
+          type: string

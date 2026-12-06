@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: payroll-events-4
+  version: 1.0.0
+paths:
+  /v1/employers:
+    post:
+      operationId: createEmployer
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Employer'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Employer:
+      type: object
+      properties:
+        id:
+          type: string
+        feeAmount:
+          type: number
+        limitAmount:
+          type: number
+        externalId:
+          type: string
+        priority:
+          type: integer
+        ratePercent:
+          type: number
+        productCode:
+          type: string
+        reasonCode:
+          type: string
+        expiryDate:
+          type: string
+        region:
+          type: string
+        active:
+          type: boolean
+        currency:
+          type: string
+        updatedAt:
+          type: string
+        riskBand:
+          type: string
+        status:
+          type: string
+        branchCode:
+          type: string
+        reference:
+          type: string
+        attempts:
+          type: integer
+        effectiveDate:
+          type: string
+        score:
+          type: integer
+        amount:
+          type: number
+        accountId:
+          type: string
+        dueDate:
+          type: string
+        createdAt:
+          type: string
+        customerId:
+          type: string
+        term:
+          type: integer
+        note:
+          type: string
+        approvedBy:
+          type: string
+        channel:
+          type: string

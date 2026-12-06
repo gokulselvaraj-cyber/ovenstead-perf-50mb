@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: onboarding-core
+server:
+  port: 8080
+onboarding:
+  page-size: 20

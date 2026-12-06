@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: reconciliation-insights-2
+  version: 1.0.0
+paths:
+  /v1/recon-breaks:
+    post:
+      operationId: createReconBreak
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ReconBreak'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    ReconBreak:
+      type: object
+      properties:
+        id:
+          type: string
+        dueDate:
+          type: string
+        expiryDate:
+          type: string
+        note:
+          type: string
+        accountId:
+          type: string
+        score:
+          type: integer
+        customerId:
+          type: string
+        effectiveDate:
+          type: string
+        productCode:
+          type: string
+        externalId:
+          type: string
+        reasonCode:
+          type: string
+        status:
+          type: string
+        priority:
+          type: integer
+        feeAmount:
+          type: number
+        term:
+          type: integer
+        branchCode:
+          type: string
+        approvedBy:
+          type: string
+        createdAt:
+          type: string
+        active:
+          type: boolean
+        reference:
+          type: string
+        amount:
+          type: number
+        region:
+          type: string
+        channel:
+          type: string
+        currency:
+          type: string
+        riskBand:
+          type: string
+        attempts:
+          type: integer
+        ratePercent:
+          type: number
+        limitAmount:
+          type: number
+        updatedAt:
+          type: string

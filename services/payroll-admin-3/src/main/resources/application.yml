@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: payroll-admin-3
+server:
+  port: 8080
+payroll:
+  page-size: 100

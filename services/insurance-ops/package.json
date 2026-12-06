@@ -1,0 +1,11 @@
+{
+  "name": "@retail/insurance-ops",
+  "version": "1.3.0",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "4.19.2"
+  }
+}

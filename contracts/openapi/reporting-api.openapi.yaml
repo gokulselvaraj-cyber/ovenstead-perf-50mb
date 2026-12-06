@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: reporting-api
+  version: 1.0.0
+paths:
+  /v1/reports:
+    post:
+      operationId: createReport
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Report'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Report:
+      type: object
+      properties:
+        id:
+          type: string
+        externalId:
+          type: string
+        productCode:
+          type: string
+        branchCode:
+          type: string
+        effectiveDate:
+          type: string
+        currency:
+          type: string
+        status:
+          type: string
+        riskBand:
+          type: string
+        active:
+          type: boolean
+        approvedBy:
+          type: string
+        accountId:
+          type: string
+        updatedAt:
+          type: string
+        expiryDate:
+          type: string
+        limitAmount:
+          type: number
+        feeAmount:
+          type: number
+        region:
+          type: string
+        reference:
+          type: string
+        term:
+          type: integer
+        createdAt:
+          type: string
+        attempts:
+          type: integer
+        note:
+          type: string
+        priority:
+          type: integer
+        dueDate:
+          type: string
+        reasonCode:
+          type: string
+        customerId:
+          type: string
+        score:
+          type: integer
+        ratePercent:
+          type: number
+        amount:
+          type: number
+        channel:
+          type: string

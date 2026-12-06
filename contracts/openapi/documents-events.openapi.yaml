@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: documents-events
+  version: 1.0.0
+paths:
+  /v1/documents:
+    post:
+      operationId: createDocument
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Document'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Document:
+      type: object
+      properties:
+        id:
+          type: string
+        expiryDate:
+          type: string
+        customerId:
+          type: string
+        branchCode:
+          type: string
+        priority:
+          type: integer
+        currency:
+          type: string
+        dueDate:
+          type: string
+        effectiveDate:
+          type: string
+        approvedBy:
+          type: string
+        externalId:
+          type: string
+        updatedAt:
+          type: string
+        ratePercent:
+          type: number
+        channel:
+          type: string
+        region:
+          type: string
+        limitAmount:
+          type: number
+        attempts:
+          type: integer
+        productCode:
+          type: string
+        term:
+          type: integer
+        accountId:
+          type: string
+        riskBand:
+          type: string
+        feeAmount:
+          type: number
+        score:
+          type: integer
+        amount:
+          type: number
+        note:
+          type: string
+        reference:
+          type: string
+        createdAt:
+          type: string
+        status:
+          type: string
+        reasonCode:
+          type: string
+        active:
+          type: boolean

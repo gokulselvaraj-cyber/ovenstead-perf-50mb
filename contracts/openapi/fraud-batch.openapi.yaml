@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fraud-batch
+  version: 1.0.0
+paths:
+  /v1/case-files:
+    post:
+      operationId: createCaseFile
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CaseFile'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    CaseFile:
+      type: object
+      properties:
+        id:
+          type: string
+        externalId:
+          type: string
+        reasonCode:
+          type: string
+        term:
+          type: integer
+        attempts:
+          type: integer
+        expiryDate:
+          type: string
+        customerId:
+          type: string
+        approvedBy:
+          type: string
+        updatedAt:
+          type: string
+        reference:
+          type: string
+        status:
+          type: string
+        channel:
+          type: string
+        effectiveDate:
+          type: string
+        priority:
+          type: integer
+        createdAt:
+          type: string
+        currency:
+          type: string
+        active:
+          type: boolean
+        region:
+          type: string
+        accountId:
+          type: string
+        branchCode:
+          type: string
+        note:
+          type: string
+        feeAmount:
+          type: number
+        ratePercent:
+          type: number
+        productCode:
+          type: string
+        limitAmount:
+          type: number
+        riskBand:
+          type: string
+        amount:
+          type: number
+        score:
+          type: integer
+        dueDate:
+          type: string

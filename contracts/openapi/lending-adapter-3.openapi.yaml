@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: lending-adapter-3
+  version: 1.0.0
+paths:
+  /v1/loan-applications:
+    post:
+      operationId: createLoanApplication
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/LoanApplication'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    LoanApplication:
+      type: object
+      properties:
+        id:
+          type: string
+        amount:
+          type: number
+        region:
+          type: string
+        customerId:
+          type: string
+        effectiveDate:
+          type: string
+        externalId:
+          type: string
+        dueDate:
+          type: string
+        note:
+          type: string
+        ratePercent:
+          type: number
+        active:
+          type: boolean
+        attempts:
+          type: integer
+        feeAmount:
+          type: number
+        accountId:
+          type: string
+        expiryDate:
+          type: string
+        term:
+          type: integer
+        currency:
+          type: string
+        status:
+          type: string
+        approvedBy:
+          type: string
+        riskBand:
+          type: string
+        channel:
+          type: string
+        productCode:
+          type: string
+        reference:
+          type: string
+        createdAt:
+          type: string
+        reasonCode:
+          type: string
+        updatedAt:
+          type: string
+        branchCode:
+          type: string
+        score:
+          type: integer
+        priority:
+          type: integer
+        limitAmount:
+          type: number

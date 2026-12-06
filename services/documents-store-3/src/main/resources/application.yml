@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: documents-store-3
+server:
+  port: 8080
+documents:
+  page-size: 50

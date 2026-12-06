@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: treasury-events-2
+server:
+  port: 8080
+treasury:
+  page-size: 100

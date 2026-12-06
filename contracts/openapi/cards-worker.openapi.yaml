@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: cards-worker
+  version: 1.0.0
+paths:
+  /v1/chargebacks:
+    post:
+      operationId: createChargeback
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Chargeback'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Chargeback:
+      type: object
+      properties:
+        id:
+          type: string
+        reference:
+          type: string
+        productCode:
+          type: string
+        feeAmount:
+          type: number
+        attempts:
+          type: integer
+        branchCode:
+          type: string
+        amount:
+          type: number
+        reasonCode:
+          type: string
+        externalId:
+          type: string
+        limitAmount:
+          type: number
+        priority:
+          type: integer
+        currency:
+          type: string
+        score:
+          type: integer
+        channel:
+          type: string
+        effectiveDate:
+          type: string
+        active:
+          type: boolean
+        accountId:
+          type: string
+        createdAt:
+          type: string
+        updatedAt:
+          type: string
+        region:
+          type: string
+        term:
+          type: integer
+        note:
+          type: string
+        riskBand:
+          type: string
+        status:
+          type: string
+        expiryDate:
+          type: string
+        customerId:
+          type: string
+        approvedBy:
+          type: string
+        dueDate:
+          type: string
+        ratePercent:
+          type: number

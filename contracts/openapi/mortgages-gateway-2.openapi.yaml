@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: mortgages-gateway-2
+  version: 1.0.0
+paths:
+  /v1/valuations:
+    post:
+      operationId: createValuation
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Valuation'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Valuation:
+      type: object
+      properties:
+        id:
+          type: string
+        accountId:
+          type: string
+        channel:
+          type: string
+        attempts:
+          type: integer
+        createdAt:
+          type: string
+        limitAmount:
+          type: number
+        customerId:
+          type: string
+        expiryDate:
+          type: string
+        region:
+          type: string
+        feeAmount:
+          type: number
+        effectiveDate:
+          type: string
+        note:
+          type: string
+        approvedBy:
+          type: string
+        externalId:
+          type: string
+        reasonCode:
+          type: string
+        ratePercent:
+          type: number
+        dueDate:
+          type: string
+        branchCode:
+          type: string
+        term:
+          type: integer
+        priority:
+          type: integer
+        score:
+          type: integer
+        reference:
+          type: string
+        amount:
+          type: number
+        updatedAt:
+          type: string
+        active:
+          type: boolean
+        productCode:
+          type: string
+        currency:
+          type: string
+        riskBand:
+          type: string
+        status:
+          type: string

@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: treasury-gateway-2
+server:
+  port: 8080
+treasury:
+  page-size: 50

@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: mortgages-store-2
+  version: 1.0.0
+paths:
+  /v1/valuations:
+    post:
+      operationId: createValuation
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Valuation'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Valuation:
+      type: object
+      properties:
+        id:
+          type: string
+        ratePercent:
+          type: number
+        feeAmount:
+          type: number
+        currency:
+          type: string
+        externalId:
+          type: string
+        note:
+          type: string
+        region:
+          type: string
+        amount:
+          type: number
+        effectiveDate:
+          type: string
+        reasonCode:
+          type: string
+        channel:
+          type: string
+        productCode:
+          type: string
+        priority:
+          type: integer
+        updatedAt:
+          type: string
+        expiryDate:
+          type: string
+        riskBand:
+          type: string
+        createdAt:
+          type: string
+        branchCode:
+          type: string
+        term:
+          type: integer
+        accountId:
+          type: string
+        score:
+          type: integer
+        attempts:
+          type: integer
+        limitAmount:
+          type: number
+        status:
+          type: string
+        reference:
+          type: string
+        active:
+          type: boolean
+        approvedBy:
+          type: string
+        customerId:
+          type: string
+        dueDate:
+          type: string

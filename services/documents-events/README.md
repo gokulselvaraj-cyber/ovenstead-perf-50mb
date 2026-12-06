@@ -1,0 +1,5 @@
+# documents-events
+
+Documents events component (python).
+
+Owner: team-documents. Runs in the retail-platform namespace.

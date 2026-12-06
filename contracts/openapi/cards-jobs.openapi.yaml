@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: cards-jobs
+  version: 1.0.0
+paths:
+  /v1/authorisations:
+    post:
+      operationId: createAuthorisation
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Authorisation'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Authorisation:
+      type: object
+      properties:
+        id:
+          type: string
+        customerId:
+          type: string
+        term:
+          type: integer
+        accountId:
+          type: string
+        limitAmount:
+          type: number
+        channel:
+          type: string
+        updatedAt:
+          type: string
+        productCode:
+          type: string
+        riskBand:
+          type: string
+        effectiveDate:
+          type: string
+        externalId:
+          type: string
+        ratePercent:
+          type: number
+        approvedBy:
+          type: string
+        status:
+          type: string
+        attempts:
+          type: integer
+        score:
+          type: integer
+        currency:
+          type: string
+        priority:
+          type: integer
+        branchCode:
+          type: string
+        dueDate:
+          type: string
+        createdAt:
+          type: string
+        amount:
+          type: number
+        feeAmount:
+          type: number
+        reference:
+          type: string
+        note:
+          type: string
+        reasonCode:
+          type: string
+        active:
+          type: boolean
+        region:
+          type: string
+        expiryDate:
+          type: string

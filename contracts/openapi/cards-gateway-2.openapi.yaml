@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: cards-gateway-2
+  version: 1.0.0
+paths:
+  /v1/card-accounts:
+    post:
+      operationId: createCardAccount
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CardAccount'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    CardAccount:
+      type: object
+      properties:
+        id:
+          type: string
+        externalId:
+          type: string
+        attempts:
+          type: integer
+        feeAmount:
+          type: number
+        branchCode:
+          type: string
+        expiryDate:
+          type: string
+        reference:
+          type: string
+        customerId:
+          type: string
+        ratePercent:
+          type: number
+        updatedAt:
+          type: string
+        active:
+          type: boolean
+        limitAmount:
+          type: number
+        dueDate:
+          type: string
+        productCode:
+          type: string
+        createdAt:
+          type: string
+        status:
+          type: string
+        region:
+          type: string
+        effectiveDate:
+          type: string
+        approvedBy:
+          type: string
+        riskBand:
+          type: string
+        note:
+          type: string
+        amount:
+          type: number
+        currency:
+          type: string
+        term:
+          type: integer
+        priority:
+          type: integer
+        accountId:
+          type: string
+        reasonCode:
+          type: string
+        channel:
+          type: string
+        score:
+          type: integer

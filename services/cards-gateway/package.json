@@ -1,0 +1,11 @@
+{
+  "name": "@retail/cards-gateway",
+  "version": "1.6.0",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "4.19.2"
+  }
+}

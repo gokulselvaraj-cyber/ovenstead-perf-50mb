@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: insurance-worker-2
+server:
+  port: 8080
+insurance:
+  page-size: 50

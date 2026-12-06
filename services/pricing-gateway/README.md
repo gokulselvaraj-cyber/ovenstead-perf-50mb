@@ -1,0 +1,5 @@
+# pricing-gateway
+
+Pricing gateway component (typescript).
+
+Owner: team-pricing. Runs in the retail-platform namespace.

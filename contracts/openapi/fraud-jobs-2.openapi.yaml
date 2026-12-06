@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fraud-jobs-2
+  version: 1.0.0
+paths:
+  /v1/risk-scores:
+    post:
+      operationId: createRiskScore
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RiskScore'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    RiskScore:
+      type: object
+      properties:
+        id:
+          type: string
+        active:
+          type: boolean
+        customerId:
+          type: string
+        dueDate:
+          type: string
+        score:
+          type: integer
+        term:
+          type: integer
+        expiryDate:
+          type: string
+        externalId:
+          type: string
+        reasonCode:
+          type: string
+        riskBand:
+          type: string
+        productCode:
+          type: string
+        region:
+          type: string
+        priority:
+          type: integer
+        currency:
+          type: string
+        ratePercent:
+          type: number
+        note:
+          type: string
+        attempts:
+          type: integer
+        approvedBy:
+          type: string
+        branchCode:
+          type: string
+        reference:
+          type: string
+        feeAmount:
+          type: number
+        effectiveDate:
+          type: string
+        accountId:
+          type: string
+        amount:
+          type: number
+        limitAmount:
+          type: number
+        createdAt:
+          type: string
+        channel:
+          type: string
+        status:
+          type: string
+        updatedAt:
+          type: string

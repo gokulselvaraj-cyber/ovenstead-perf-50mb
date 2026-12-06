@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fx-worker
+  version: 1.0.0
+paths:
+  /v1/currency-pairs:
+    post:
+      operationId: createCurrencyPair
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CurrencyPair'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    CurrencyPair:
+      type: object
+      properties:
+        id:
+          type: string
+        reference:
+          type: string
+        riskBand:
+          type: string
+        productCode:
+          type: string
+        note:
+          type: string
+        limitAmount:
+          type: number
+        status:
+          type: string
+        accountId:
+          type: string
+        ratePercent:
+          type: number
+        updatedAt:
+          type: string
+        customerId:
+          type: string
+        term:
+          type: integer
+        effectiveDate:
+          type: string
+        priority:
+          type: integer
+        externalId:
+          type: string
+        attempts:
+          type: integer
+        region:
+          type: string
+        feeAmount:
+          type: number
+        reasonCode:
+          type: string
+        dueDate:
+          type: string
+        active:
+          type: boolean
+        branchCode:
+          type: string
+        channel:
+          type: string
+        approvedBy:
+          type: string
+        score:
+          type: integer
+        createdAt:
+          type: string
+        amount:
+          type: number
+        currency:
+          type: string
+        expiryDate:
+          type: string

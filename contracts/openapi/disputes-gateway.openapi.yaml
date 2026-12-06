@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: disputes-gateway
+  version: 1.0.0
+paths:
+  /v1/evidences:
+    post:
+      operationId: createEvidence
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Evidence'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Evidence:
+      type: object
+      properties:
+        id:
+          type: string
+        priority:
+          type: integer
+        branchCode:
+          type: string
+        effectiveDate:
+          type: string
+        accountId:
+          type: string
+        ratePercent:
+          type: number
+        feeAmount:
+          type: number
+        region:
+          type: string
+        currency:
+          type: string
+        attempts:
+          type: integer
+        limitAmount:
+          type: number
+        updatedAt:
+          type: string
+        reasonCode:
+          type: string
+        externalId:
+          type: string
+        customerId:
+          type: string
+        active:
+          type: boolean
+        status:
+          type: string
+        score:
+          type: integer
+        channel:
+          type: string
+        createdAt:
+          type: string
+        reference:
+          type: string
+        dueDate:
+          type: string
+        riskBand:
+          type: string
+        term:
+          type: integer
+        productCode:
+          type: string
+        note:
+          type: string
+        approvedBy:
+          type: string
+        amount:
+          type: number
+        expiryDate:
+          type: string

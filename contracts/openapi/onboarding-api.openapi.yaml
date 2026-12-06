@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: onboarding-api
+  version: 1.0.0
+paths:
+  /v1/identity-checks:
+    post:
+      operationId: createIdentityCheck
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/IdentityCheck'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    IdentityCheck:
+      type: object
+      properties:
+        id:
+          type: string
+        riskBand:
+          type: string
+        approvedBy:
+          type: string
+        createdAt:
+          type: string
+        reference:
+          type: string
+        term:
+          type: integer
+        region:
+          type: string
+        active:
+          type: boolean
+        customerId:
+          type: string
+        limitAmount:
+          type: number
+        expiryDate:
+          type: string
+        amount:
+          type: number
+        reasonCode:
+          type: string
+        accountId:
+          type: string
+        attempts:
+          type: integer
+        externalId:
+          type: string
+        feeAmount:
+          type: number
+        note:
+          type: string
+        branchCode:
+          type: string
+        effectiveDate:
+          type: string
+        updatedAt:
+          type: string
+        dueDate:
+          type: string
+        channel:
+          type: string
+        score:
+          type: integer
+        productCode:
+          type: string
+        currency:
+          type: string
+        status:
+          type: string
+        priority:
+          type: integer
+        ratePercent:
+          type: number

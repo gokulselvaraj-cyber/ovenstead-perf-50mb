@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fx-worker-3
+  version: 1.0.0
+paths:
+  /v1/confirmations:
+    post:
+      operationId: createConfirmation
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Confirmation'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Confirmation:
+      type: object
+      properties:
+        id:
+          type: string
+        createdAt:
+          type: string
+        active:
+          type: boolean
+        limitAmount:
+          type: number
+        attempts:
+          type: integer
+        priority:
+          type: integer
+        currency:
+          type: string
+        ratePercent:
+          type: number
+        updatedAt:
+          type: string
+        reasonCode:
+          type: string
+        customerId:
+          type: string
+        amount:
+          type: number
+        externalId:
+          type: string
+        region:
+          type: string
+        score:
+          type: integer
+        expiryDate:
+          type: string
+        channel:
+          type: string
+        term:
+          type: integer
+        reference:
+          type: string
+        note:
+          type: string
+        productCode:
+          type: string
+        branchCode:
+          type: string
+        riskBand:
+          type: string
+        approvedBy:
+          type: string
+        status:
+          type: string
+        effectiveDate:
+          type: string
+        dueDate:
+          type: string
+        accountId:
+          type: string
+        feeAmount:
+          type: number

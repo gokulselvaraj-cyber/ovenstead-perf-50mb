@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: reconciliation-core
+  version: 1.0.0
+paths:
+  /v1/adjustments:
+    post:
+      operationId: createAdjustment
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Adjustment'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Adjustment:
+      type: object
+      properties:
+        id:
+          type: string
+        dueDate:
+          type: string
+        accountId:
+          type: string
+        score:
+          type: integer
+        currency:
+          type: string
+        reasonCode:
+          type: string
+        externalId:
+          type: string
+        status:
+          type: string
+        region:
+          type: string
+        feeAmount:
+          type: number
+        attempts:
+          type: integer
+        customerId:
+          type: string
+        updatedAt:
+          type: string
+        ratePercent:
+          type: number
+        amount:
+          type: number
+        riskBand:
+          type: string
+        effectiveDate:
+          type: string
+        approvedBy:
+          type: string
+        branchCode:
+          type: string
+        reference:
+          type: string
+        channel:
+          type: string
+        expiryDate:
+          type: string
+        productCode:
+          type: string
+        limitAmount:
+          type: number
+        createdAt:
+          type: string
+        active:
+          type: boolean
+        priority:
+          type: integer
+        term:
+          type: integer
+        note:
+          type: string

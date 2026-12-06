@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: disputes-rules
+  version: 1.0.0
+paths:
+  /v1/refunds:
+    post:
+      operationId: createRefund
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Refund'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Refund:
+      type: object
+      properties:
+        id:
+          type: string
+        term:
+          type: integer
+        expiryDate:
+          type: string
+        amount:
+          type: number
+        score:
+          type: integer
+        ratePercent:
+          type: number
+        productCode:
+          type: string
+        approvedBy:
+          type: string
+        feeAmount:
+          type: number
+        currency:
+          type: string
+        channel:
+          type: string
+        attempts:
+          type: integer
+        reasonCode:
+          type: string
+        riskBand:
+          type: string
+        active:
+          type: boolean
+        accountId:
+          type: string
+        status:
+          type: string
+        priority:
+          type: integer
+        effectiveDate:
+          type: string
+        externalId:
+          type: string
+        region:
+          type: string
+        createdAt:
+          type: string
+        updatedAt:
+          type: string
+        branchCode:
+          type: string
+        customerId:
+          type: string
+        reference:
+          type: string
+        note:
+          type: string
+        limitAmount:
+          type: number
+        dueDate:
+          type: string

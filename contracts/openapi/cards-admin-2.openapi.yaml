@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: cards-admin-2
+  version: 1.0.0
+paths:
+  /v1/settlements:
+    post:
+      operationId: createSettlement
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Settlement'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Settlement:
+      type: object
+      properties:
+        id:
+          type: string
+        approvedBy:
+          type: string
+        feeAmount:
+          type: number
+        term:
+          type: integer
+        attempts:
+          type: integer
+        reasonCode:
+          type: string
+        riskBand:
+          type: string
+        amount:
+          type: number
+        priority:
+          type: integer
+        region:
+          type: string
+        active:
+          type: boolean
+        externalId:
+          type: string
+        channel:
+          type: string
+        currency:
+          type: string
+        limitAmount:
+          type: number
+        note:
+          type: string
+        customerId:
+          type: string
+        branchCode:
+          type: string
+        createdAt:
+          type: string
+        reference:
+          type: string
+        score:
+          type: integer
+        status:
+          type: string
+        updatedAt:
+          type: string
+        expiryDate:
+          type: string
+        effectiveDate:
+          type: string
+        dueDate:
+          type: string
+        accountId:
+          type: string
+        productCode:
+          type: string
+        ratePercent:
+          type: number

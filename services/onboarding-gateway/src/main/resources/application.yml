@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: onboarding-gateway
+server:
+  port: 8080
+onboarding:
+  page-size: 20

@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: disputes-batch
+  version: 1.0.0
+paths:
+  /v1/refunds:
+    post:
+      operationId: createRefund
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Refund'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Refund:
+      type: object
+      properties:
+        id:
+          type: string
+        productCode:
+          type: string
+        reference:
+          type: string
+        updatedAt:
+          type: string
+        priority:
+          type: integer
+        currency:
+          type: string
+        amount:
+          type: number
+        status:
+          type: string
+        createdAt:
+          type: string
+        externalId:
+          type: string
+        active:
+          type: boolean
+        branchCode:
+          type: string
+        feeAmount:
+          type: number
+        reasonCode:
+          type: string
+        accountId:
+          type: string
+        channel:
+          type: string
+        approvedBy:
+          type: string
+        score:
+          type: integer
+        riskBand:
+          type: string
+        limitAmount:
+          type: number
+        note:
+          type: string
+        ratePercent:
+          type: number
+        term:
+          type: integer
+        expiryDate:
+          type: string
+        attempts:
+          type: integer
+        region:
+          type: string
+        effectiveDate:
+          type: string
+        customerId:
+          type: string
+        dueDate:
+          type: string

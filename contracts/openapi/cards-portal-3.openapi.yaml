@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: cards-portal-3
+  version: 1.0.0
+paths:
+  /v1/card-limits:
+    post:
+      operationId: createCardLimit
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CardLimit'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    CardLimit:
+      type: object
+      properties:
+        id:
+          type: string
+        createdAt:
+          type: string
+        branchCode:
+          type: string
+        reference:
+          type: string
+        channel:
+          type: string
+        productCode:
+          type: string
+        priority:
+          type: integer
+        reasonCode:
+          type: string
+        updatedAt:
+          type: string
+        active:
+          type: boolean
+        currency:
+          type: string
+        ratePercent:
+          type: number
+        status:
+          type: string
+        attempts:
+          type: integer
+        customerId:
+          type: string
+        score:
+          type: integer
+        limitAmount:
+          type: number
+        note:
+          type: string
+        accountId:
+          type: string
+        riskBand:
+          type: string
+        dueDate:
+          type: string
+        amount:
+          type: number
+        region:
+          type: string
+        expiryDate:
+          type: string
+        effectiveDate:
+          type: string
+        feeAmount:
+          type: number
+        term:
+          type: integer
+        externalId:
+          type: string
+        approvedBy:
+          type: string

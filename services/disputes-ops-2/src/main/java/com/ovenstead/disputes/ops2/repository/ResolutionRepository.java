@@ -1,0 +1,32 @@
+package com.ovenstead.disputes.ops2.repository;
+
+import com.ovenstead.disputes.ops2.domain.Resolution;
+import java.math.BigDecimal;
+import java.time.LocalDate;
+import java.util.List;
+import java.util.Optional;
+
+public interface ResolutionRepository {
+
+    Optional<Resolution> findById(String id);
+
+    Resolution save(Resolution value);
+
+    List<Resolution> findByChannel(String channel);
+    List<Resolution> findByBranchCode(String branchCode);
+    List<Resolution> findByAccountId(String accountId);
+    List<Resolution> findByReasonCode(String reasonCode);
+    List<Resolution> findByDueDate(LocalDate dueDate);
+    List<Resolution> findByRiskBand(String riskBand);
+    List<Resolution> findByReference(String reference);
+    List<Resolution> findByStatus(String status);
+    List<Resolution> findByCustomerId(String customerId);
+    List<Resolution> findByNote(String note);
+    List<Resolution> findByCurrency(String currency);
+    List<Resolution> findByProductCode(String productCode);
+    List<Resolution> findByExternalId(String externalId);
+    List<Resolution> findByExpiryDate(LocalDate expiryDate);
+    List<Resolution> findByEffectiveDate(LocalDate effectiveDate);
+    List<Resolution> findByRegion(String region);
+    List<Resolution> findByApprovedBy(String approvedBy);
+}

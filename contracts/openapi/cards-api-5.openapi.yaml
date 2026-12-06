@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: cards-api-5
+  version: 1.0.0
+paths:
+  /v1/card-accounts:
+    post:
+      operationId: createCardAccount
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CardAccount'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    CardAccount:
+      type: object
+      properties:
+        id:
+          type: string
+        effectiveDate:
+          type: string
+        reasonCode:
+          type: string
+        approvedBy:
+          type: string
+        priority:
+          type: integer
+        term:
+          type: integer
+        createdAt:
+          type: string
+        productCode:
+          type: string
+        accountId:
+          type: string
+        dueDate:
+          type: string
+        feeAmount:
+          type: number
+        active:
+          type: boolean
+        ratePercent:
+          type: number
+        reference:
+          type: string
+        updatedAt:
+          type: string
+        status:
+          type: string
+        note:
+          type: string
+        customerId:
+          type: string
+        externalId:
+          type: string
+        region:
+          type: string
+        limitAmount:
+          type: number
+        riskBand:
+          type: string
+        amount:
+          type: number
+        score:
+          type: integer
+        channel:
+          type: string
+        branchCode:
+          type: string
+        expiryDate:
+          type: string
+        attempts:
+          type: integer
+        currency:
+          type: string

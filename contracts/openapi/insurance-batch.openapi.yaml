@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: insurance-batch
+  version: 1.0.0
+paths:
+  /v1/policys:
+    post:
+      operationId: createPolicy
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Policy'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Policy:
+      type: object
+      properties:
+        id:
+          type: string
+        term:
+          type: integer
+        createdAt:
+          type: string
+        reference:
+          type: string
+        limitAmount:
+          type: number
+        updatedAt:
+          type: string
+        attempts:
+          type: integer
+        externalId:
+          type: string
+        score:
+          type: integer
+        note:
+          type: string
+        riskBand:
+          type: string
+        effectiveDate:
+          type: string
+        dueDate:
+          type: string
+        status:
+          type: string
+        amount:
+          type: number
+        active:
+          type: boolean
+        currency:
+          type: string
+        channel:
+          type: string
+        priority:
+          type: integer
+        ratePercent:
+          type: number
+        accountId:
+          type: string
+        reasonCode:
+          type: string
+        productCode:
+          type: string
+        customerId:
+          type: string
+        feeAmount:
+          type: number
+        region:
+          type: string
+        approvedBy:
+          type: string
+        expiryDate:
+          type: string
+        branchCode:
+          type: string

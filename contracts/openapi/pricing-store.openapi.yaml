@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: pricing-store
+  version: 1.0.0
+paths:
+  /v1/bundles:
+    post:
+      operationId: createBundle
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Bundle'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Bundle:
+      type: object
+      properties:
+        id:
+          type: string
+        externalId:
+          type: string
+        attempts:
+          type: integer
+        feeAmount:
+          type: number
+        expiryDate:
+          type: string
+        amount:
+          type: number
+        reference:
+          type: string
+        active:
+          type: boolean
+        effectiveDate:
+          type: string
+        updatedAt:
+          type: string
+        createdAt:
+          type: string
+        ratePercent:
+          type: number
+        currency:
+          type: string
+        reasonCode:
+          type: string
+        customerId:
+          type: string
+        approvedBy:
+          type: string
+        riskBand:
+          type: string
+        channel:
+          type: string
+        score:
+          type: integer
+        limitAmount:
+          type: number
+        region:
+          type: string
+        branchCode:
+          type: string
+        accountId:
+          type: string
+        productCode:
+          type: string
+        dueDate:
+          type: string
+        priority:
+          type: integer
+        note:
+          type: string
+        status:
+          type: string
+        term:
+          type: integer

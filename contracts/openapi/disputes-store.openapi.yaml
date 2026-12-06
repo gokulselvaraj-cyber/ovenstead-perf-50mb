@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: disputes-store
+  version: 1.0.0
+paths:
+  /v1/evidences:
+    post:
+      operationId: createEvidence
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Evidence'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Evidence:
+      type: object
+      properties:
+        id:
+          type: string
+        externalId:
+          type: string
+        expiryDate:
+          type: string
+        accountId:
+          type: string
+        productCode:
+          type: string
+        limitAmount:
+          type: number
+        amount:
+          type: number
+        status:
+          type: string
+        approvedBy:
+          type: string
+        createdAt:
+          type: string
+        reasonCode:
+          type: string
+        effectiveDate:
+          type: string
+        note:
+          type: string
+        region:
+          type: string
+        score:
+          type: integer
+        branchCode:
+          type: string
+        feeAmount:
+          type: number
+        riskBand:
+          type: string
+        term:
+          type: integer
+        ratePercent:
+          type: number
+        currency:
+          type: string
+        priority:
+          type: integer
+        customerId:
+          type: string
+        updatedAt:
+          type: string
+        dueDate:
+          type: string
+        active:
+          type: boolean
+        channel:
+          type: string
+        attempts:
+          type: integer
+        reference:
+          type: string

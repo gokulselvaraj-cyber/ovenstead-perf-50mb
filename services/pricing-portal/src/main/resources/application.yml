@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: pricing-portal
+server:
+  port: 8080
+pricing:
+  page-size: 20

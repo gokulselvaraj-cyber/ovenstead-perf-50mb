@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: rewards-store-3
+  version: 1.0.0
+paths:
+  /v1/redemptions:
+    post:
+      operationId: createRedemption
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Redemption'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Redemption:
+      type: object
+      properties:
+        id:
+          type: string
+        reference:
+          type: string
+        attempts:
+          type: integer
+        term:
+          type: integer
+        score:
+          type: integer
+        customerId:
+          type: string
+        externalId:
+          type: string
+        limitAmount:
+          type: number
+        feeAmount:
+          type: number
+        productCode:
+          type: string
+        status:
+          type: string
+        riskBand:
+          type: string
+        updatedAt:
+          type: string
+        accountId:
+          type: string
+        priority:
+          type: integer
+        dueDate:
+          type: string
+        expiryDate:
+          type: string
+        channel:
+          type: string
+        active:
+          type: boolean
+        branchCode:
+          type: string
+        createdAt:
+          type: string
+        region:
+          type: string
+        ratePercent:
+          type: number
+        currency:
+          type: string
+        reasonCode:
+          type: string
+        effectiveDate:
+          type: string
+        note:
+          type: string
+        approvedBy:
+          type: string
+        amount:
+          type: number

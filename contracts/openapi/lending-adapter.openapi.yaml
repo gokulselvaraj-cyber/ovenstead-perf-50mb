@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: lending-adapter
+  version: 1.0.0
+paths:
+  /v1/arrangements:
+    post:
+      operationId: createArrangement
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Arrangement'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Arrangement:
+      type: object
+      properties:
+        id:
+          type: string
+        accountId:
+          type: string
+        dueDate:
+          type: string
+        amount:
+          type: number
+        riskBand:
+          type: string
+        updatedAt:
+          type: string
+        region:
+          type: string
+        limitAmount:
+          type: number
+        reference:
+          type: string
+        productCode:
+          type: string
+        channel:
+          type: string
+        attempts:
+          type: integer
+        ratePercent:
+          type: number
+        expiryDate:
+          type: string
+        feeAmount:
+          type: number
+        branchCode:
+          type: string
+        createdAt:
+          type: string
+        customerId:
+          type: string
+        reasonCode:
+          type: string
+        approvedBy:
+          type: string
+        externalId:
+          type: string
+        status:
+          type: string
+        effectiveDate:
+          type: string
+        priority:
+          type: integer
+        term:
+          type: integer
+        active:
+          type: boolean
+        score:
+          type: integer
+        note:
+          type: string
+        currency:
+          type: string

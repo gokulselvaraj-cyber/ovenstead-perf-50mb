@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: reconciliation-ops-2
+  version: 1.0.0
+paths:
+  /v1/control-totals:
+    post:
+      operationId: createControlTotal
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ControlTotal'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    ControlTotal:
+      type: object
+      properties:
+        id:
+          type: string
+        active:
+          type: boolean
+        effectiveDate:
+          type: string
+        term:
+          type: integer
+        limitAmount:
+          type: number
+        priority:
+          type: integer
+        region:
+          type: string
+        riskBand:
+          type: string
+        updatedAt:
+          type: string
+        approvedBy:
+          type: string
+        ratePercent:
+          type: number
+        reasonCode:
+          type: string
+        attempts:
+          type: integer
+        dueDate:
+          type: string
+        accountId:
+          type: string
+        channel:
+          type: string
+        amount:
+          type: number
+        note:
+          type: string
+        currency:
+          type: string
+        customerId:
+          type: string
+        score:
+          type: integer
+        externalId:
+          type: string
+        createdAt:
+          type: string
+        branchCode:
+          type: string
+        reference:
+          type: string
+        feeAmount:
+          type: number
+        status:
+          type: string
+        expiryDate:
+          type: string
+        productCode:
+          type: string

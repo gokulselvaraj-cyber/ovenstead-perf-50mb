@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: cards-api
+  version: 1.0.0
+paths:
+  /v1/chargebacks:
+    post:
+      operationId: createChargeback
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Chargeback'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Chargeback:
+      type: object
+      properties:
+        id:
+          type: string
+        expiryDate:
+          type: string
+        limitAmount:
+          type: number
+        note:
+          type: string
+        attempts:
+          type: integer
+        score:
+          type: integer
+        dueDate:
+          type: string
+        productCode:
+          type: string
+        feeAmount:
+          type: number
+        externalId:
+          type: string
+        approvedBy:
+          type: string
+        ratePercent:
+          type: number
+        channel:
+          type: string
+        effectiveDate:
+          type: string
+        region:
+          type: string
+        active:
+          type: boolean
+        amount:
+          type: number
+        reasonCode:
+          type: string
+        customerId:
+          type: string
+        updatedAt:
+          type: string
+        term:
+          type: integer
+        currency:
+          type: string
+        accountId:
+          type: string
+        reference:
+          type: string
+        createdAt:
+          type: string
+        priority:
+          type: integer
+        status:
+          type: string
+        riskBand:
+          type: string
+        branchCode:
+          type: string

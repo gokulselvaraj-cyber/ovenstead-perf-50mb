@@ -1,0 +1,3 @@
+<p>Dear {{ customer.first_name }},</p>
+<p>The nightly batch reconciles cards totals with the ledger before 02:00. On-call engineers should check the cards-portal-5 dashboard before restarting pods. cards-portal-5 owns the cards records and publishes a change event after every update. The nightly batch reconciles cards totals with the ledger before 02:00.</p>
+{% if reference %}<p>Reference: {{ reference }}</p>{% endif %}

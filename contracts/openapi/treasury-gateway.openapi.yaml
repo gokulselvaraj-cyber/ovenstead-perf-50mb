@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: treasury-gateway
+  version: 1.0.0
+paths:
+  /v1/counterpartys:
+    post:
+      operationId: createCounterparty
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Counterparty'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Counterparty:
+      type: object
+      properties:
+        id:
+          type: string
+        currency:
+          type: string
+        productCode:
+          type: string
+        reasonCode:
+          type: string
+        term:
+          type: integer
+        externalId:
+          type: string
+        amount:
+          type: number
+        note:
+          type: string
+        effectiveDate:
+          type: string
+        updatedAt:
+          type: string
+        branchCode:
+          type: string
+        status:
+          type: string
+        dueDate:
+          type: string
+        customerId:
+          type: string
+        accountId:
+          type: string
+        score:
+          type: integer
+        feeAmount:
+          type: number
+        limitAmount:
+          type: number
+        attempts:
+          type: integer
+        riskBand:
+          type: string
+        ratePercent:
+          type: number
+        expiryDate:
+          type: string
+        channel:
+          type: string
+        active:
+          type: boolean
+        approvedBy:
+          type: string
+        reference:
+          type: string
+        priority:
+          type: integer
+        createdAt:
+          type: string
+        region:
+          type: string

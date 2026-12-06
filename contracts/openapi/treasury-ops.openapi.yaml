@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: treasury-ops
+  version: 1.0.0
+paths:
+  /v1/liquidity-positions:
+    post:
+      operationId: createLiquidityPosition
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/LiquidityPosition'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    LiquidityPosition:
+      type: object
+      properties:
+        id:
+          type: string
+        score:
+          type: integer
+        active:
+          type: boolean
+        expiryDate:
+          type: string
+        branchCode:
+          type: string
+        customerId:
+          type: string
+        channel:
+          type: string
+        riskBand:
+          type: string
+        approvedBy:
+          type: string
+        ratePercent:
+          type: number
+        status:
+          type: string
+        feeAmount:
+          type: number
+        createdAt:
+          type: string
+        updatedAt:
+          type: string
+        amount:
+          type: number
+        term:
+          type: integer
+        reasonCode:
+          type: string
+        priority:
+          type: integer
+        region:
+          type: string
+        dueDate:
+          type: string
+        reference:
+          type: string
+        currency:
+          type: string
+        accountId:
+          type: string
+        attempts:
+          type: integer
+        note:
+          type: string
+        externalId:
+          type: string
+        limitAmount:
+          type: number
+        productCode:
+          type: string
+        effectiveDate:
+          type: string

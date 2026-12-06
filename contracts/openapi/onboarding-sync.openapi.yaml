@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: onboarding-sync
+  version: 1.0.0
+paths:
+  /v1/identity-checks:
+    post:
+      operationId: createIdentityCheck
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/IdentityCheck'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    IdentityCheck:
+      type: object
+      properties:
+        id:
+          type: string
+        reference:
+          type: string
+        createdAt:
+          type: string
+        status:
+          type: string
+        term:
+          type: integer
+        currency:
+          type: string
+        customerId:
+          type: string
+        reasonCode:
+          type: string
+        active:
+          type: boolean
+        channel:
+          type: string
+        feeAmount:
+          type: number
+        branchCode:
+          type: string
+        updatedAt:
+          type: string
+        effectiveDate:
+          type: string
+        riskBand:
+          type: string
+        region:
+          type: string
+        priority:
+          type: integer
+        limitAmount:
+          type: number
+        score:
+          type: integer
+        accountId:
+          type: string
+        attempts:
+          type: integer
+        approvedBy:
+          type: string
+        expiryDate:
+          type: string
+        ratePercent:
+          type: number
+        externalId:
+          type: string
+        note:
+          type: string
+        dueDate:
+          type: string
+        productCode:
+          type: string
+        amount:
+          type: number

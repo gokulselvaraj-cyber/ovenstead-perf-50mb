@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: collections-admin
+server:
+  port: 8080
+collections:
+  page-size: 20

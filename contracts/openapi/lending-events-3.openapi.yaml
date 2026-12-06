@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: lending-events-3
+  version: 1.0.0
+paths:
+  /v1/loan-applications:
+    post:
+      operationId: createLoanApplication
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/LoanApplication'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    LoanApplication:
+      type: object
+      properties:
+        id:
+          type: string
+        ratePercent:
+          type: number
+        expiryDate:
+          type: string
+        reasonCode:
+          type: string
+        active:
+          type: boolean
+        branchCode:
+          type: string
+        updatedAt:
+          type: string
+        approvedBy:
+          type: string
+        score:
+          type: integer
+        reference:
+          type: string
+        limitAmount:
+          type: number
+        term:
+          type: integer
+        channel:
+          type: string
+        region:
+          type: string
+        accountId:
+          type: string
+        effectiveDate:
+          type: string
+        customerId:
+          type: string
+        status:
+          type: string
+        note:
+          type: string
+        riskBand:
+          type: string
+        priority:
+          type: integer
+        externalId:
+          type: string
+        productCode:
+          type: string
+        currency:
+          type: string
+        feeAmount:
+          type: number
+        attempts:
+          type: integer
+        createdAt:
+          type: string
+        dueDate:
+          type: string
+        amount:
+          type: number

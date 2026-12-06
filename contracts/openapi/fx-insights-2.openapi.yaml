@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fx-insights-2
+  version: 1.0.0
+paths:
+  /v1/currency-pairs:
+    post:
+      operationId: createCurrencyPair
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CurrencyPair'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    CurrencyPair:
+      type: object
+      properties:
+        id:
+          type: string
+        createdAt:
+          type: string
+        productCode:
+          type: string
+        expiryDate:
+          type: string
+        channel:
+          type: string
+        accountId:
+          type: string
+        note:
+          type: string
+        dueDate:
+          type: string
+        customerId:
+          type: string
+        approvedBy:
+          type: string
+        externalId:
+          type: string
+        riskBand:
+          type: string
+        updatedAt:
+          type: string
+        priority:
+          type: integer
+        status:
+          type: string
+        reference:
+          type: string
+        active:
+          type: boolean
+        reasonCode:
+          type: string
+        ratePercent:
+          type: number
+        branchCode:
+          type: string
+        effectiveDate:
+          type: string
+        limitAmount:
+          type: number
+        amount:
+          type: number
+        score:
+          type: integer
+        feeAmount:
+          type: number
+        currency:
+          type: string
+        term:
+          type: integer
+        region:
+          type: string
+        attempts:
+          type: integer

@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: cards-worker-2
+  version: 1.0.0
+paths:
+  /v1/card-accounts:
+    post:
+      operationId: createCardAccount
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CardAccount'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    CardAccount:
+      type: object
+      properties:
+        id:
+          type: string
+        reference:
+          type: string
+        accountId:
+          type: string
+        createdAt:
+          type: string
+        feeAmount:
+          type: number
+        currency:
+          type: string
+        approvedBy:
+          type: string
+        term:
+          type: integer
+        dueDate:
+          type: string
+        region:
+          type: string
+        externalId:
+          type: string
+        productCode:
+          type: string
+        limitAmount:
+          type: number
+        note:
+          type: string
+        ratePercent:
+          type: number
+        customerId:
+          type: string
+        expiryDate:
+          type: string
+        riskBand:
+          type: string
+        attempts:
+          type: integer
+        effectiveDate:
+          type: string
+        status:
+          type: string
+        branchCode:
+          type: string
+        updatedAt:
+          type: string
+        reasonCode:
+          type: string
+        score:
+          type: integer
+        amount:
+          type: number
+        channel:
+          type: string
+        active:
+          type: boolean
+        priority:
+          type: integer

@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: lending-store
+  version: 1.0.0
+paths:
+  /v1/credit-decisions:
+    post:
+      operationId: createCreditDecision
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreditDecision'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    CreditDecision:
+      type: object
+      properties:
+        id:
+          type: string
+        dueDate:
+          type: string
+        productCode:
+          type: string
+        externalId:
+          type: string
+        feeAmount:
+          type: number
+        channel:
+          type: string
+        priority:
+          type: integer
+        term:
+          type: integer
+        note:
+          type: string
+        score:
+          type: integer
+        updatedAt:
+          type: string
+        reasonCode:
+          type: string
+        approvedBy:
+          type: string
+        riskBand:
+          type: string
+        region:
+          type: string
+        branchCode:
+          type: string
+        limitAmount:
+          type: number
+        currency:
+          type: string
+        amount:
+          type: number
+        attempts:
+          type: integer
+        reference:
+          type: string
+        createdAt:
+          type: string
+        status:
+          type: string
+        accountId:
+          type: string
+        effectiveDate:
+          type: string
+        customerId:
+          type: string
+        active:
+          type: boolean
+        ratePercent:
+          type: number
+        expiryDate:
+          type: string

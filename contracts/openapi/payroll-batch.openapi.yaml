@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: payroll-batch
+  version: 1.0.0
+paths:
+  /v1/employers:
+    post:
+      operationId: createEmployer
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Employer'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Employer:
+      type: object
+      properties:
+        id:
+          type: string
+        term:
+          type: integer
+        effectiveDate:
+          type: string
+        region:
+          type: string
+        dueDate:
+          type: string
+        feeAmount:
+          type: number
+        approvedBy:
+          type: string
+        branchCode:
+          type: string
+        reasonCode:
+          type: string
+        score:
+          type: integer
+        accountId:
+          type: string
+        currency:
+          type: string
+        limitAmount:
+          type: number
+        riskBand:
+          type: string
+        reference:
+          type: string
+        createdAt:
+          type: string
+        customerId:
+          type: string
+        active:
+          type: boolean
+        externalId:
+          type: string
+        amount:
+          type: number
+        priority:
+          type: integer
+        attempts:
+          type: integer
+        channel:
+          type: string
+        productCode:
+          type: string
+        status:
+          type: string
+        updatedAt:
+          type: string
+        note:
+          type: string
+        expiryDate:
+          type: string
+        ratePercent:
+          type: number

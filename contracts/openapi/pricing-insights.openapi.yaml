@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: pricing-insights
+  version: 1.0.0
+paths:
+  /v1/bundles:
+    post:
+      operationId: createBundle
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Bundle'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Bundle:
+      type: object
+      properties:
+        id:
+          type: string
+        reasonCode:
+          type: string
+        productCode:
+          type: string
+        channel:
+          type: string
+        externalId:
+          type: string
+        amount:
+          type: number
+        ratePercent:
+          type: number
+        approvedBy:
+          type: string
+        status:
+          type: string
+        createdAt:
+          type: string
+        riskBand:
+          type: string
+        active:
+          type: boolean
+        currency:
+          type: string
+        priority:
+          type: integer
+        limitAmount:
+          type: number
+        note:
+          type: string
+        feeAmount:
+          type: number
+        dueDate:
+          type: string
+        customerId:
+          type: string
+        score:
+          type: integer
+        branchCode:
+          type: string
+        updatedAt:
+          type: string
+        effectiveDate:
+          type: string
+        reference:
+          type: string
+        term:
+          type: integer
+        attempts:
+          type: integer
+        accountId:
+          type: string
+        expiryDate:
+          type: string
+        region:
+          type: string

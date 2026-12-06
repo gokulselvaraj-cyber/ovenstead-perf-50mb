@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: documents-store-3
+  version: 1.0.0
+paths:
+  /v1/documents:
+    post:
+      operationId: createDocument
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Document'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Document:
+      type: object
+      properties:
+        id:
+          type: string
+        status:
+          type: string
+        productCode:
+          type: string
+        expiryDate:
+          type: string
+        ratePercent:
+          type: number
+        customerId:
+          type: string
+        createdAt:
+          type: string
+        priority:
+          type: integer
+        note:
+          type: string
+        channel:
+          type: string
+        limitAmount:
+          type: number
+        dueDate:
+          type: string
+        approvedBy:
+          type: string
+        reference:
+          type: string
+        term:
+          type: integer
+        externalId:
+          type: string
+        currency:
+          type: string
+        branchCode:
+          type: string
+        reasonCode:
+          type: string
+        effectiveDate:
+          type: string
+        region:
+          type: string
+        score:
+          type: integer
+        updatedAt:
+          type: string
+        amount:
+          type: number
+        accountId:
+          type: string
+        riskBand:
+          type: string
+        active:
+          type: boolean
+        attempts:
+          type: integer
+        feeAmount:
+          type: number

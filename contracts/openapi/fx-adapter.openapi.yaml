@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fx-adapter
+  version: 1.0.0
+paths:
+  /v1/fx-quotes:
+    post:
+      operationId: createFxQuote
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/FxQuote'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    FxQuote:
+      type: object
+      properties:
+        id:
+          type: string
+        externalId:
+          type: string
+        channel:
+          type: string
+        productCode:
+          type: string
+        limitAmount:
+          type: number
+        note:
+          type: string
+        active:
+          type: boolean
+        attempts:
+          type: integer
+        approvedBy:
+          type: string
+        region:
+          type: string
+        reasonCode:
+          type: string
+        dueDate:
+          type: string
+        updatedAt:
+          type: string
+        amount:
+          type: number
+        feeAmount:
+          type: number
+        score:
+          type: integer
+        customerId:
+          type: string
+        expiryDate:
+          type: string
+        term:
+          type: integer
+        ratePercent:
+          type: number
+        effectiveDate:
+          type: string
+        priority:
+          type: integer
+        accountId:
+          type: string
+        riskBand:
+          type: string
+        reference:
+          type: string
+        branchCode:
+          type: string
+        currency:
+          type: string
+        status:
+          type: string
+        createdAt:
+          type: string

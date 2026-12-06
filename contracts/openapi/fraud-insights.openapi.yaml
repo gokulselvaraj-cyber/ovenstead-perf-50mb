@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fraud-insights
+  version: 1.0.0
+paths:
+  /v1/case-files:
+    post:
+      operationId: createCaseFile
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CaseFile'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    CaseFile:
+      type: object
+      properties:
+        id:
+          type: string
+        ratePercent:
+          type: number
+        term:
+          type: integer
+        createdAt:
+          type: string
+        reference:
+          type: string
+        expiryDate:
+          type: string
+        customerId:
+          type: string
+        approvedBy:
+          type: string
+        branchCode:
+          type: string
+        riskBand:
+          type: string
+        priority:
+          type: integer
+        feeAmount:
+          type: number
+        externalId:
+          type: string
+        reasonCode:
+          type: string
+        effectiveDate:
+          type: string
+        score:
+          type: integer
+        region:
+          type: string
+        limitAmount:
+          type: number
+        productCode:
+          type: string
+        active:
+          type: boolean
+        accountId:
+          type: string
+        dueDate:
+          type: string
+        updatedAt:
+          type: string
+        attempts:
+          type: integer
+        channel:
+          type: string
+        note:
+          type: string
+        amount:
+          type: number
+        status:
+          type: string
+        currency:
+          type: string

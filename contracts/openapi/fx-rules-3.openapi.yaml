@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fx-rules-3
+  version: 1.0.0
+paths:
+  /v1/nettings:
+    post:
+      operationId: createNetting
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Netting'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Netting:
+      type: object
+      properties:
+        id:
+          type: string
+        updatedAt:
+          type: string
+        riskBand:
+          type: string
+        effectiveDate:
+          type: string
+        accountId:
+          type: string
+        amount:
+          type: number
+        customerId:
+          type: string
+        externalId:
+          type: string
+        productCode:
+          type: string
+        feeAmount:
+          type: number
+        reference:
+          type: string
+        channel:
+          type: string
+        region:
+          type: string
+        attempts:
+          type: integer
+        term:
+          type: integer
+        active:
+          type: boolean
+        note:
+          type: string
+        branchCode:
+          type: string
+        approvedBy:
+          type: string
+        ratePercent:
+          type: number
+        status:
+          type: string
+        score:
+          type: integer
+        createdAt:
+          type: string
+        dueDate:
+          type: string
+        limitAmount:
+          type: number
+        currency:
+          type: string
+        reasonCode:
+          type: string
+        priority:
+          type: integer
+        expiryDate:
+          type: string

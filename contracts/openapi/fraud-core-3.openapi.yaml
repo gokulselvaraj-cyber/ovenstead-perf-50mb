@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fraud-core-3
+  version: 1.0.0
+paths:
+  /v1/rules:
+    post:
+      operationId: createRule
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Rule'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Rule:
+      type: object
+      properties:
+        id:
+          type: string
+        note:
+          type: string
+        channel:
+          type: string
+        term:
+          type: integer
+        status:
+          type: string
+        effectiveDate:
+          type: string
+        createdAt:
+          type: string
+        reasonCode:
+          type: string
+        dueDate:
+          type: string
+        productCode:
+          type: string
+        region:
+          type: string
+        amount:
+          type: number
+        feeAmount:
+          type: number
+        approvedBy:
+          type: string
+        accountId:
+          type: string
+        reference:
+          type: string
+        expiryDate:
+          type: string
+        priority:
+          type: integer
+        updatedAt:
+          type: string
+        customerId:
+          type: string
+        limitAmount:
+          type: number
+        branchCode:
+          type: string
+        score:
+          type: integer
+        externalId:
+          type: string
+        attempts:
+          type: integer
+        ratePercent:
+          type: number
+        currency:
+          type: string
+        active:
+          type: boolean
+        riskBand:
+          type: string

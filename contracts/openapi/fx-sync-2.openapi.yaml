@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fx-sync-2
+  version: 1.0.0
+paths:
+  /v1/fx-quotes:
+    post:
+      operationId: createFxQuote
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/FxQuote'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    FxQuote:
+      type: object
+      properties:
+        id:
+          type: string
+        active:
+          type: boolean
+        productCode:
+          type: string
+        approvedBy:
+          type: string
+        limitAmount:
+          type: number
+        dueDate:
+          type: string
+        accountId:
+          type: string
+        effectiveDate:
+          type: string
+        createdAt:
+          type: string
+        priority:
+          type: integer
+        score:
+          type: integer
+        riskBand:
+          type: string
+        region:
+          type: string
+        ratePercent:
+          type: number
+        attempts:
+          type: integer
+        term:
+          type: integer
+        note:
+          type: string
+        branchCode:
+          type: string
+        customerId:
+          type: string
+        amount:
+          type: number
+        updatedAt:
+          type: string
+        feeAmount:
+          type: number
+        reference:
+          type: string
+        channel:
+          type: string
+        currency:
+          type: string
+        reasonCode:
+          type: string
+        externalId:
+          type: string
+        expiryDate:
+          type: string
+        status:
+          type: string

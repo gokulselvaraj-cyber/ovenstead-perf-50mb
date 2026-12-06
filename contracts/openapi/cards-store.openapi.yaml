@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: cards-store
+  version: 1.0.0
+paths:
+  /v1/settlements:
+    post:
+      operationId: createSettlement
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Settlement'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Settlement:
+      type: object
+      properties:
+        id:
+          type: string
+        limitAmount:
+          type: number
+        reference:
+          type: string
+        reasonCode:
+          type: string
+        updatedAt:
+          type: string
+        dueDate:
+          type: string
+        priority:
+          type: integer
+        active:
+          type: boolean
+        attempts:
+          type: integer
+        feeAmount:
+          type: number
+        currency:
+          type: string
+        amount:
+          type: number
+        status:
+          type: string
+        effectiveDate:
+          type: string
+        approvedBy:
+          type: string
+        customerId:
+          type: string
+        riskBand:
+          type: string
+        channel:
+          type: string
+        score:
+          type: integer
+        expiryDate:
+          type: string
+        ratePercent:
+          type: number
+        branchCode:
+          type: string
+        region:
+          type: string
+        accountId:
+          type: string
+        term:
+          type: integer
+        note:
+          type: string
+        externalId:
+          type: string
+        productCode:
+          type: string
+        createdAt:
+          type: string

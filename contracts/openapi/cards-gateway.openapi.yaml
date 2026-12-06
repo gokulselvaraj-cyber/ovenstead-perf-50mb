@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: cards-gateway
+  version: 1.0.0
+paths:
+  /v1/settlements:
+    post:
+      operationId: createSettlement
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Settlement'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Settlement:
+      type: object
+      properties:
+        id:
+          type: string
+        approvedBy:
+          type: string
+        limitAmount:
+          type: number
+        status:
+          type: string
+        branchCode:
+          type: string
+        dueDate:
+          type: string
+        region:
+          type: string
+        expiryDate:
+          type: string
+        updatedAt:
+          type: string
+        customerId:
+          type: string
+        reasonCode:
+          type: string
+        reference:
+          type: string
+        createdAt:
+          type: string
+        channel:
+          type: string
+        note:
+          type: string
+        ratePercent:
+          type: number
+        score:
+          type: integer
+        active:
+          type: boolean
+        amount:
+          type: number
+        effectiveDate:
+          type: string
+        priority:
+          type: integer
+        feeAmount:
+          type: number
+        productCode:
+          type: string
+        attempts:
+          type: integer
+        externalId:
+          type: string
+        accountId:
+          type: string
+        currency:
+          type: string
+        term:
+          type: integer
+        riskBand:
+          type: string

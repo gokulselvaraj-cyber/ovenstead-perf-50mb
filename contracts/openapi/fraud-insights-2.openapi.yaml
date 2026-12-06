@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fraud-insights-2
+  version: 1.0.0
+paths:
+  /v1/watchlists:
+    post:
+      operationId: createWatchlist
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Watchlist'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Watchlist:
+      type: object
+      properties:
+        id:
+          type: string
+        riskBand:
+          type: string
+        effectiveDate:
+          type: string
+        channel:
+          type: string
+        limitAmount:
+          type: number
+        approvedBy:
+          type: string
+        createdAt:
+          type: string
+        dueDate:
+          type: string
+        updatedAt:
+          type: string
+        feeAmount:
+          type: number
+        branchCode:
+          type: string
+        ratePercent:
+          type: number
+        currency:
+          type: string
+        accountId:
+          type: string
+        productCode:
+          type: string
+        score:
+          type: integer
+        active:
+          type: boolean
+        reference:
+          type: string
+        externalId:
+          type: string
+        term:
+          type: integer
+        attempts:
+          type: integer
+        priority:
+          type: integer
+        note:
+          type: string
+        status:
+          type: string
+        customerId:
+          type: string
+        reasonCode:
+          type: string
+        amount:
+          type: number
+        region:
+          type: string
+        expiryDate:
+          type: string

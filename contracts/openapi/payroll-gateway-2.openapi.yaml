@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: payroll-gateway-2
+  version: 1.0.0
+paths:
+  /v1/employers:
+    post:
+      operationId: createEmployer
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Employer'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Employer:
+      type: object
+      properties:
+        id:
+          type: string
+        active:
+          type: boolean
+        ratePercent:
+          type: number
+        approvedBy:
+          type: string
+        expiryDate:
+          type: string
+        priority:
+          type: integer
+        status:
+          type: string
+        reasonCode:
+          type: string
+        updatedAt:
+          type: string
+        createdAt:
+          type: string
+        productCode:
+          type: string
+        feeAmount:
+          type: number
+        note:
+          type: string
+        attempts:
+          type: integer
+        externalId:
+          type: string
+        dueDate:
+          type: string
+        amount:
+          type: number
+        currency:
+          type: string
+        score:
+          type: integer
+        customerId:
+          type: string
+        term:
+          type: integer
+        branchCode:
+          type: string
+        reference:
+          type: string
+        riskBand:
+          type: string
+        channel:
+          type: string
+        accountId:
+          type: string
+        effectiveDate:
+          type: string
+        region:
+          type: string
+        limitAmount:
+          type: number

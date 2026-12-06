@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fraud-events
+  version: 1.0.0
+paths:
+  /v1/rules:
+    post:
+      operationId: createRule
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Rule'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Rule:
+      type: object
+      properties:
+        id:
+          type: string
+        priority:
+          type: integer
+        accountId:
+          type: string
+        riskBand:
+          type: string
+        score:
+          type: integer
+        term:
+          type: integer
+        productCode:
+          type: string
+        expiryDate:
+          type: string
+        reference:
+          type: string
+        customerId:
+          type: string
+        reasonCode:
+          type: string
+        branchCode:
+          type: string
+        limitAmount:
+          type: number
+        currency:
+          type: string
+        status:
+          type: string
+        dueDate:
+          type: string
+        note:
+          type: string
+        attempts:
+          type: integer
+        ratePercent:
+          type: number
+        approvedBy:
+          type: string
+        amount:
+          type: number
+        updatedAt:
+          type: string
+        active:
+          type: boolean
+        createdAt:
+          type: string
+        effectiveDate:
+          type: string
+        region:
+          type: string
+        feeAmount:
+          type: number
+        externalId:
+          type: string
+        channel:
+          type: string

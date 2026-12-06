@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: rewards-batch-2
+  version: 1.0.0
+paths:
+  /v1/redemptions:
+    post:
+      operationId: createRedemption
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Redemption'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Redemption:
+      type: object
+      properties:
+        id:
+          type: string
+        feeAmount:
+          type: number
+        active:
+          type: boolean
+        term:
+          type: integer
+        reasonCode:
+          type: string
+        amount:
+          type: number
+        dueDate:
+          type: string
+        externalId:
+          type: string
+        channel:
+          type: string
+        customerId:
+          type: string
+        branchCode:
+          type: string
+        score:
+          type: integer
+        limitAmount:
+          type: number
+        updatedAt:
+          type: string
+        note:
+          type: string
+        currency:
+          type: string
+        createdAt:
+          type: string
+        status:
+          type: string
+        priority:
+          type: integer
+        productCode:
+          type: string
+        expiryDate:
+          type: string
+        riskBand:
+          type: string
+        reference:
+          type: string
+        attempts:
+          type: integer
+        approvedBy:
+          type: string
+        effectiveDate:
+          type: string
+        ratePercent:
+          type: number
+        accountId:
+          type: string
+        region:
+          type: string

@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: mortgages-gateway-3
+  version: 1.0.0
+paths:
+  /v1/mortgage-cases:
+    post:
+      operationId: createMortgageCase
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/MortgageCase'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    MortgageCase:
+      type: object
+      properties:
+        id:
+          type: string
+        externalId:
+          type: string
+        feeAmount:
+          type: number
+        dueDate:
+          type: string
+        reasonCode:
+          type: string
+        amount:
+          type: number
+        updatedAt:
+          type: string
+        attempts:
+          type: integer
+        region:
+          type: string
+        note:
+          type: string
+        status:
+          type: string
+        customerId:
+          type: string
+        ratePercent:
+          type: number
+        currency:
+          type: string
+        approvedBy:
+          type: string
+        branchCode:
+          type: string
+        score:
+          type: integer
+        riskBand:
+          type: string
+        active:
+          type: boolean
+        limitAmount:
+          type: number
+        createdAt:
+          type: string
+        accountId:
+          type: string
+        effectiveDate:
+          type: string
+        productCode:
+          type: string
+        expiryDate:
+          type: string
+        term:
+          type: integer
+        channel:
+          type: string
+        reference:
+          type: string
+        priority:
+          type: integer

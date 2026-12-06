@@ -1,0 +1,4 @@
+[project]
+name = "payroll-ops-3"
+version = "1.4.0"
+requires-python = ">=3.12"

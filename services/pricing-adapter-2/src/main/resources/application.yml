@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: pricing-adapter-2
+server:
+  port: 8080
+pricing:
+  page-size: 50

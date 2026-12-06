@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: disputes-admin-3
+server:
+  port: 8080
+disputes:
+  page-size: 50

@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: disputes-jobs-5
+server:
+  port: 8080
+disputes:
+  page-size: 20

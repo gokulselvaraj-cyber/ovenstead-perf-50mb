@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: insurance-rules-3
+  version: 1.0.0
+paths:
+  /v1/policys:
+    post:
+      operationId: createPolicy
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Policy'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Policy:
+      type: object
+      properties:
+        id:
+          type: string
+        priority:
+          type: integer
+        currency:
+          type: string
+        score:
+          type: integer
+        term:
+          type: integer
+        productCode:
+          type: string
+        riskBand:
+          type: string
+        dueDate:
+          type: string
+        expiryDate:
+          type: string
+        reasonCode:
+          type: string
+        limitAmount:
+          type: number
+        amount:
+          type: number
+        note:
+          type: string
+        approvedBy:
+          type: string
+        attempts:
+          type: integer
+        reference:
+          type: string
+        updatedAt:
+          type: string
+        region:
+          type: string
+        active:
+          type: boolean
+        createdAt:
+          type: string
+        externalId:
+          type: string
+        status:
+          type: string
+        channel:
+          type: string
+        accountId:
+          type: string
+        effectiveDate:
+          type: string
+        customerId:
+          type: string
+        branchCode:
+          type: string
+        feeAmount:
+          type: number
+        ratePercent:
+          type: number

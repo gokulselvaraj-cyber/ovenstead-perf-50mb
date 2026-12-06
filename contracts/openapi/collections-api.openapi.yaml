@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: collections-api
+  version: 1.0.0
+paths:
+  /v1/arrears:
+    post:
+      operationId: createArrear
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Arrear'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Arrear:
+      type: object
+      properties:
+        id:
+          type: string
+        customerId:
+          type: string
+        updatedAt:
+          type: string
+        attempts:
+          type: integer
+        accountId:
+          type: string
+        branchCode:
+          type: string
+        productCode:
+          type: string
+        effectiveDate:
+          type: string
+        reasonCode:
+          type: string
+        amount:
+          type: number
+        score:
+          type: integer
+        currency:
+          type: string
+        channel:
+          type: string
+        feeAmount:
+          type: number
+        ratePercent:
+          type: number
+        priority:
+          type: integer
+        active:
+          type: boolean
+        riskBand:
+          type: string
+        externalId:
+          type: string
+        approvedBy:
+          type: string
+        limitAmount:
+          type: number
+        createdAt:
+          type: string
+        reference:
+          type: string
+        term:
+          type: integer
+        status:
+          type: string
+        note:
+          type: string
+        region:
+          type: string
+        dueDate:
+          type: string
+        expiryDate:
+          type: string

@@ -1,0 +1,19 @@
+using LendingInsights.Domain;
+using LendingInsights.Services;
+using Microsoft.AspNetCore.Mvc;
+
+namespace LendingInsights.Controllers;
+
+[ApiController]
+[Route("v1/loan-applications")]
+public class LoanApplicationController : ControllerBase
+{
+    private readonly LoanApplicationService _service = new();
+
+    [HttpPost]
+    public IActionResult Create(LoanApplication loanApplication)
+    {
+        var problems = _service.Validate(loanApplication);
+        return problems.Count == 0 ? Created($"/v1/{v}s/{loanApplication.Id}", loanApplication) : UnprocessableEntity(problems);
+    }
+}

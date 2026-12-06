@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: branch-jobs-3
+  version: 1.0.0
+paths:
+  /v1/branchs:
+    post:
+      operationId: createBranch
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Branch'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Branch:
+      type: object
+      properties:
+        id:
+          type: string
+        accountId:
+          type: string
+        updatedAt:
+          type: string
+        externalId:
+          type: string
+        ratePercent:
+          type: number
+        active:
+          type: boolean
+        amount:
+          type: number
+        createdAt:
+          type: string
+        score:
+          type: integer
+        dueDate:
+          type: string
+        attempts:
+          type: integer
+        currency:
+          type: string
+        status:
+          type: string
+        productCode:
+          type: string
+        region:
+          type: string
+        reasonCode:
+          type: string
+        customerId:
+          type: string
+        limitAmount:
+          type: number
+        reference:
+          type: string
+        term:
+          type: integer
+        expiryDate:
+          type: string
+        priority:
+          type: integer
+        feeAmount:
+          type: number
+        channel:
+          type: string
+        branchCode:
+          type: string
+        approvedBy:
+          type: string
+        note:
+          type: string
+        effectiveDate:
+          type: string
+        riskBand:
+          type: string

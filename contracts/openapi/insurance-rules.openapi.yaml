@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: insurance-rules
+  version: 1.0.0
+paths:
+  /v1/claims:
+    post:
+      operationId: createClaim
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Claim'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Claim:
+      type: object
+      properties:
+        id:
+          type: string
+        reference:
+          type: string
+        score:
+          type: integer
+        updatedAt:
+          type: string
+        note:
+          type: string
+        externalId:
+          type: string
+        dueDate:
+          type: string
+        status:
+          type: string
+        term:
+          type: integer
+        branchCode:
+          type: string
+        feeAmount:
+          type: number
+        effectiveDate:
+          type: string
+        active:
+          type: boolean
+        limitAmount:
+          type: number
+        riskBand:
+          type: string
+        customerId:
+          type: string
+        reasonCode:
+          type: string
+        currency:
+          type: string
+        ratePercent:
+          type: number
+        attempts:
+          type: integer
+        channel:
+          type: string
+        expiryDate:
+          type: string
+        createdAt:
+          type: string
+        accountId:
+          type: string
+        productCode:
+          type: string
+        amount:
+          type: number
+        approvedBy:
+          type: string
+        priority:
+          type: integer
+        region:
+          type: string

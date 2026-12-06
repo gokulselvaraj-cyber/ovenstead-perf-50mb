@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: disputes-admin-4
+  version: 1.0.0
+paths:
+  /v1/disputes:
+    post:
+      operationId: createDispute
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Dispute'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Dispute:
+      type: object
+      properties:
+        id:
+          type: string
+        term:
+          type: integer
+        accountId:
+          type: string
+        updatedAt:
+          type: string
+        attempts:
+          type: integer
+        limitAmount:
+          type: number
+        priority:
+          type: integer
+        customerId:
+          type: string
+        note:
+          type: string
+        currency:
+          type: string
+        productCode:
+          type: string
+        dueDate:
+          type: string
+        amount:
+          type: number
+        region:
+          type: string
+        effectiveDate:
+          type: string
+        channel:
+          type: string
+        reasonCode:
+          type: string
+        reference:
+          type: string
+        active:
+          type: boolean
+        ratePercent:
+          type: number
+        expiryDate:
+          type: string
+        externalId:
+          type: string
+        score:
+          type: integer
+        status:
+          type: string
+        branchCode:
+          type: string
+        feeAmount:
+          type: number
+        approvedBy:
+          type: string
+        riskBand:
+          type: string
+        createdAt:
+          type: string

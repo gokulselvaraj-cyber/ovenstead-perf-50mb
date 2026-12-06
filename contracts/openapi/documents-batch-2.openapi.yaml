@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: documents-batch-2
+  version: 1.0.0
+paths:
+  /v1/templates:
+    post:
+      operationId: createTemplate
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Template'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Template:
+      type: object
+      properties:
+        id:
+          type: string
+        accountId:
+          type: string
+        branchCode:
+          type: string
+        dueDate:
+          type: string
+        approvedBy:
+          type: string
+        reasonCode:
+          type: string
+        term:
+          type: integer
+        productCode:
+          type: string
+        createdAt:
+          type: string
+        channel:
+          type: string
+        riskBand:
+          type: string
+        feeAmount:
+          type: number
+        note:
+          type: string
+        customerId:
+          type: string
+        attempts:
+          type: integer
+        score:
+          type: integer
+        status:
+          type: string
+        region:
+          type: string
+        limitAmount:
+          type: number
+        expiryDate:
+          type: string
+        amount:
+          type: number
+        effectiveDate:
+          type: string
+        priority:
+          type: integer
+        ratePercent:
+          type: number
+        currency:
+          type: string
+        externalId:
+          type: string
+        reference:
+          type: string
+        active:
+          type: boolean
+        updatedAt:
+          type: string

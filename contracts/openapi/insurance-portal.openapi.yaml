@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: insurance-portal
+  version: 1.0.0
+paths:
+  /v1/policys:
+    post:
+      operationId: createPolicy
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Policy'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Policy:
+      type: object
+      properties:
+        id:
+          type: string
+        active:
+          type: boolean
+        currency:
+          type: string
+        score:
+          type: integer
+        status:
+          type: string
+        feeAmount:
+          type: number
+        limitAmount:
+          type: number
+        riskBand:
+          type: string
+        ratePercent:
+          type: number
+        channel:
+          type: string
+        reference:
+          type: string
+        priority:
+          type: integer
+        attempts:
+          type: integer
+        dueDate:
+          type: string
+        createdAt:
+          type: string
+        reasonCode:
+          type: string
+        expiryDate:
+          type: string
+        externalId:
+          type: string
+        note:
+          type: string
+        productCode:
+          type: string
+        accountId:
+          type: string
+        customerId:
+          type: string
+        term:
+          type: integer
+        amount:
+          type: number
+        effectiveDate:
+          type: string
+        branchCode:
+          type: string
+        updatedAt:
+          type: string
+        approvedBy:
+          type: string
+        region:
+          type: string

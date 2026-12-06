@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: branch-portal-2
+  version: 1.0.0
+paths:
+  /v1/cash-drawers:
+    post:
+      operationId: createCashDrawer
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CashDrawer'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    CashDrawer:
+      type: object
+      properties:
+        id:
+          type: string
+        feeAmount:
+          type: number
+        channel:
+          type: string
+        status:
+          type: string
+        dueDate:
+          type: string
+        reference:
+          type: string
+        amount:
+          type: number
+        productCode:
+          type: string
+        customerId:
+          type: string
+        region:
+          type: string
+        priority:
+          type: integer
+        effectiveDate:
+          type: string
+        currency:
+          type: string
+        approvedBy:
+          type: string
+        reasonCode:
+          type: string
+        note:
+          type: string
+        score:
+          type: integer
+        active:
+          type: boolean
+        accountId:
+          type: string
+        term:
+          type: integer
+        riskBand:
+          type: string
+        attempts:
+          type: integer
+        createdAt:
+          type: string
+        updatedAt:
+          type: string
+        branchCode:
+          type: string
+        externalId:
+          type: string
+        expiryDate:
+          type: string
+        limitAmount:
+          type: number
+        ratePercent:
+          type: number

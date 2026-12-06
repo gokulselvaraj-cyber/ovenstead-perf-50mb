@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: onboarding-store
+  version: 1.0.0
+paths:
+  /v1/address-proofs:
+    post:
+      operationId: createAddressProof
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AddressProof'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    AddressProof:
+      type: object
+      properties:
+        id:
+          type: string
+        feeAmount:
+          type: number
+        currency:
+          type: string
+        active:
+          type: boolean
+        approvedBy:
+          type: string
+        reference:
+          type: string
+        dueDate:
+          type: string
+        updatedAt:
+          type: string
+        expiryDate:
+          type: string
+        limitAmount:
+          type: number
+        region:
+          type: string
+        term:
+          type: integer
+        channel:
+          type: string
+        status:
+          type: string
+        reasonCode:
+          type: string
+        createdAt:
+          type: string
+        score:
+          type: integer
+        priority:
+          type: integer
+        accountId:
+          type: string
+        customerId:
+          type: string
+        effectiveDate:
+          type: string
+        attempts:
+          type: integer
+        ratePercent:
+          type: number
+        externalId:
+          type: string
+        amount:
+          type: number
+        note:
+          type: string
+        branchCode:
+          type: string
+        riskBand:
+          type: string
+        productCode:
+          type: string

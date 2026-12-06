@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: collections-events
+  version: 1.0.0
+paths:
+  /v1/promise-to-pays:
+    post:
+      operationId: createPromiseToPay
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PromiseToPay'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    PromiseToPay:
+      type: object
+      properties:
+        id:
+          type: string
+        riskBand:
+          type: string
+        reference:
+          type: string
+        ratePercent:
+          type: number
+        effectiveDate:
+          type: string
+        region:
+          type: string
+        active:
+          type: boolean
+        approvedBy:
+          type: string
+        priority:
+          type: integer
+        expiryDate:
+          type: string
+        createdAt:
+          type: string
+        externalId:
+          type: string
+        dueDate:
+          type: string
+        updatedAt:
+          type: string
+        currency:
+          type: string
+        amount:
+          type: number
+        note:
+          type: string
+        limitAmount:
+          type: number
+        customerId:
+          type: string
+        term:
+          type: integer
+        attempts:
+          type: integer
+        score:
+          type: integer
+        status:
+          type: string
+        reasonCode:
+          type: string
+        channel:
+          type: string
+        feeAmount:
+          type: number
+        accountId:
+          type: string
+        productCode:
+          type: string
+        branchCode:
+          type: string

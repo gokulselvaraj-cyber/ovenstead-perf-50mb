@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fraud-store
+  version: 1.0.0
+paths:
+  /v1/alerts:
+    post:
+      operationId: createAlert
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Alert'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Alert:
+      type: object
+      properties:
+        id:
+          type: string
+        createdAt:
+          type: string
+        feeAmount:
+          type: number
+        updatedAt:
+          type: string
+        branchCode:
+          type: string
+        reference:
+          type: string
+        riskBand:
+          type: string
+        attempts:
+          type: integer
+        priority:
+          type: integer
+        ratePercent:
+          type: number
+        note:
+          type: string
+        externalId:
+          type: string
+        expiryDate:
+          type: string
+        active:
+          type: boolean
+        term:
+          type: integer
+        approvedBy:
+          type: string
+        currency:
+          type: string
+        amount:
+          type: number
+        limitAmount:
+          type: number
+        status:
+          type: string
+        dueDate:
+          type: string
+        channel:
+          type: string
+        reasonCode:
+          type: string
+        customerId:
+          type: string
+        score:
+          type: integer
+        productCode:
+          type: string
+        accountId:
+          type: string
+        region:
+          type: string
+        effectiveDate:
+          type: string

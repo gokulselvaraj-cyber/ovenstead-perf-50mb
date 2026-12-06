@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: pricing-sync-2
+  version: 1.0.0
+paths:
+  /v1/bundles:
+    post:
+      operationId: createBundle
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Bundle'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Bundle:
+      type: object
+      properties:
+        id:
+          type: string
+        region:
+          type: string
+        channel:
+          type: string
+        externalId:
+          type: string
+        status:
+          type: string
+        accountId:
+          type: string
+        productCode:
+          type: string
+        priority:
+          type: integer
+        customerId:
+          type: string
+        ratePercent:
+          type: number
+        currency:
+          type: string
+        branchCode:
+          type: string
+        approvedBy:
+          type: string
+        limitAmount:
+          type: number
+        active:
+          type: boolean
+        reference:
+          type: string
+        riskBand:
+          type: string
+        term:
+          type: integer
+        effectiveDate:
+          type: string
+        note:
+          type: string
+        reasonCode:
+          type: string
+        score:
+          type: integer
+        amount:
+          type: number
+        dueDate:
+          type: string
+        feeAmount:
+          type: number
+        attempts:
+          type: integer
+        updatedAt:
+          type: string
+        expiryDate:
+          type: string
+        createdAt:
+          type: string

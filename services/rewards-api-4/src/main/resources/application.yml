@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: rewards-api-4
+server:
+  port: 8080
+rewards:
+  page-size: 50

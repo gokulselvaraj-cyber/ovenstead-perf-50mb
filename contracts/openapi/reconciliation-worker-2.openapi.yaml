@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: reconciliation-worker-2
+  version: 1.0.0
+paths:
+  /v1/match-groups:
+    post:
+      operationId: createMatchGroup
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/MatchGroup'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    MatchGroup:
+      type: object
+      properties:
+        id:
+          type: string
+        amount:
+          type: number
+        productCode:
+          type: string
+        approvedBy:
+          type: string
+        customerId:
+          type: string
+        updatedAt:
+          type: string
+        channel:
+          type: string
+        active:
+          type: boolean
+        accountId:
+          type: string
+        currency:
+          type: string
+        branchCode:
+          type: string
+        reasonCode:
+          type: string
+        externalId:
+          type: string
+        riskBand:
+          type: string
+        effectiveDate:
+          type: string
+        priority:
+          type: integer
+        status:
+          type: string
+        feeAmount:
+          type: number
+        attempts:
+          type: integer
+        term:
+          type: integer
+        expiryDate:
+          type: string
+        limitAmount:
+          type: number
+        ratePercent:
+          type: number
+        reference:
+          type: string
+        note:
+          type: string
+        region:
+          type: string
+        createdAt:
+          type: string
+        score:
+          type: integer
+        dueDate:
+          type: string

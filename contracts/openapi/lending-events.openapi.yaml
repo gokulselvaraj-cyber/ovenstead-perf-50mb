@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: lending-events
+  version: 1.0.0
+paths:
+  /v1/repayments:
+    post:
+      operationId: createRepayment
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Repayment'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Repayment:
+      type: object
+      properties:
+        id:
+          type: string
+        approvedBy:
+          type: string
+        riskBand:
+          type: string
+        priority:
+          type: integer
+        externalId:
+          type: string
+        active:
+          type: boolean
+        region:
+          type: string
+        channel:
+          type: string
+        dueDate:
+          type: string
+        term:
+          type: integer
+        expiryDate:
+          type: string
+        updatedAt:
+          type: string
+        feeAmount:
+          type: number
+        accountId:
+          type: string
+        note:
+          type: string
+        reference:
+          type: string
+        amount:
+          type: number
+        currency:
+          type: string
+        reasonCode:
+          type: string
+        createdAt:
+          type: string
+        attempts:
+          type: integer
+        score:
+          type: integer
+        productCode:
+          type: string
+        ratePercent:
+          type: number
+        effectiveDate:
+          type: string
+        branchCode:
+          type: string
+        limitAmount:
+          type: number
+        status:
+          type: string
+        customerId:
+          type: string

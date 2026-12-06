@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: cards-insights-3
+  version: 1.0.0
+paths:
+  /v1/settlements:
+    post:
+      operationId: createSettlement
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Settlement'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Settlement:
+      type: object
+      properties:
+        id:
+          type: string
+        active:
+          type: boolean
+        status:
+          type: string
+        branchCode:
+          type: string
+        region:
+          type: string
+        amount:
+          type: number
+        note:
+          type: string
+        externalId:
+          type: string
+        createdAt:
+          type: string
+        expiryDate:
+          type: string
+        productCode:
+          type: string
+        limitAmount:
+          type: number
+        accountId:
+          type: string
+        feeAmount:
+          type: number
+        currency:
+          type: string
+        effectiveDate:
+          type: string
+        riskBand:
+          type: string
+        reference:
+          type: string
+        term:
+          type: integer
+        channel:
+          type: string
+        ratePercent:
+          type: number
+        attempts:
+          type: integer
+        approvedBy:
+          type: string
+        dueDate:
+          type: string
+        customerId:
+          type: string
+        updatedAt:
+          type: string
+        score:
+          type: integer
+        priority:
+          type: integer
+        reasonCode:
+          type: string

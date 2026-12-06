@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: savings-ops
+  version: 1.0.0
+paths:
+  /v1/maturitys:
+    post:
+      operationId: createMaturity
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Maturity'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Maturity:
+      type: object
+      properties:
+        id:
+          type: string
+        term:
+          type: integer
+        status:
+          type: string
+        region:
+          type: string
+        channel:
+          type: string
+        currency:
+          type: string
+        approvedBy:
+          type: string
+        amount:
+          type: number
+        accountId:
+          type: string
+        limitAmount:
+          type: number
+        reference:
+          type: string
+        updatedAt:
+          type: string
+        dueDate:
+          type: string
+        effectiveDate:
+          type: string
+        active:
+          type: boolean
+        feeAmount:
+          type: number
+        branchCode:
+          type: string
+        customerId:
+          type: string
+        reasonCode:
+          type: string
+        ratePercent:
+          type: number
+        productCode:
+          type: string
+        note:
+          type: string
+        riskBand:
+          type: string
+        attempts:
+          type: integer
+        externalId:
+          type: string
+        createdAt:
+          type: string
+        score:
+          type: integer
+        expiryDate:
+          type: string
+        priority:
+          type: integer

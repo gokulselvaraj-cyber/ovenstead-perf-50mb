@@ -1,0 +1,4 @@
+[project]
+name = "cards-rules"
+version = "1.13.0"
+requires-python = ">=3.12"

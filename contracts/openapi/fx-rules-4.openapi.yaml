@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fx-rules-4
+  version: 1.0.0
+paths:
+  /v1/fx-trades:
+    post:
+      operationId: createFxTrade
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/FxTrade'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    FxTrade:
+      type: object
+      properties:
+        id:
+          type: string
+        limitAmount:
+          type: number
+        score:
+          type: integer
+        effectiveDate:
+          type: string
+        reference:
+          type: string
+        branchCode:
+          type: string
+        riskBand:
+          type: string
+        createdAt:
+          type: string
+        term:
+          type: integer
+        reasonCode:
+          type: string
+        region:
+          type: string
+        active:
+          type: boolean
+        productCode:
+          type: string
+        externalId:
+          type: string
+        accountId:
+          type: string
+        ratePercent:
+          type: number
+        feeAmount:
+          type: number
+        status:
+          type: string
+        note:
+          type: string
+        priority:
+          type: integer
+        currency:
+          type: string
+        dueDate:
+          type: string
+        customerId:
+          type: string
+        amount:
+          type: number
+        channel:
+          type: string
+        updatedAt:
+          type: string
+        attempts:
+          type: integer
+        approvedBy:
+          type: string
+        expiryDate:
+          type: string

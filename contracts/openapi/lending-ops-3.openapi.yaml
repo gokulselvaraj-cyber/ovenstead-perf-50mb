@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: lending-ops-3
+  version: 1.0.0
+paths:
+  /v1/collaterals:
+    post:
+      operationId: createCollateral
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Collateral'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Collateral:
+      type: object
+      properties:
+        id:
+          type: string
+        approvedBy:
+          type: string
+        ratePercent:
+          type: number
+        riskBand:
+          type: string
+        channel:
+          type: string
+        productCode:
+          type: string
+        note:
+          type: string
+        updatedAt:
+          type: string
+        score:
+          type: integer
+        customerId:
+          type: string
+        accountId:
+          type: string
+        amount:
+          type: number
+        reasonCode:
+          type: string
+        region:
+          type: string
+        term:
+          type: integer
+        effectiveDate:
+          type: string
+        attempts:
+          type: integer
+        dueDate:
+          type: string
+        reference:
+          type: string
+        active:
+          type: boolean
+        createdAt:
+          type: string
+        expiryDate:
+          type: string
+        priority:
+          type: integer
+        status:
+          type: string
+        feeAmount:
+          type: number
+        branchCode:
+          type: string
+        currency:
+          type: string
+        limitAmount:
+          type: number
+        externalId:
+          type: string

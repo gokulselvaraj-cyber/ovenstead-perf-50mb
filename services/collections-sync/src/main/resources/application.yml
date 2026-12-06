@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: collections-sync
+server:
+  port: 8080
+collections:
+  page-size: 20

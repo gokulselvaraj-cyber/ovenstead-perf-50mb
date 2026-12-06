@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: disputes-jobs-5
+  version: 1.0.0
+paths:
+  /v1/refunds:
+    post:
+      operationId: createRefund
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Refund'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Refund:
+      type: object
+      properties:
+        id:
+          type: string
+        branchCode:
+          type: string
+        productCode:
+          type: string
+        createdAt:
+          type: string
+        updatedAt:
+          type: string
+        region:
+          type: string
+        dueDate:
+          type: string
+        attempts:
+          type: integer
+        approvedBy:
+          type: string
+        amount:
+          type: number
+        score:
+          type: integer
+        term:
+          type: integer
+        accountId:
+          type: string
+        note:
+          type: string
+        riskBand:
+          type: string
+        reference:
+          type: string
+        customerId:
+          type: string
+        active:
+          type: boolean
+        currency:
+          type: string
+        channel:
+          type: string
+        reasonCode:
+          type: string
+        ratePercent:
+          type: number
+        expiryDate:
+          type: string
+        feeAmount:
+          type: number
+        priority:
+          type: integer
+        status:
+          type: string
+        limitAmount:
+          type: number
+        effectiveDate:
+          type: string
+        externalId:
+          type: string

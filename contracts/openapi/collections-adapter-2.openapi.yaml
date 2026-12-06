@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: collections-adapter-2
+  version: 1.0.0
+paths:
+  /v1/write-offs:
+    post:
+      operationId: createWriteOff
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/WriteOff'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    WriteOff:
+      type: object
+      properties:
+        id:
+          type: string
+        accountId:
+          type: string
+        dueDate:
+          type: string
+        region:
+          type: string
+        feeAmount:
+          type: number
+        productCode:
+          type: string
+        reference:
+          type: string
+        attempts:
+          type: integer
+        approvedBy:
+          type: string
+        term:
+          type: integer
+        effectiveDate:
+          type: string
+        amount:
+          type: number
+        branchCode:
+          type: string
+        ratePercent:
+          type: number
+        note:
+          type: string
+        externalId:
+          type: string
+        score:
+          type: integer
+        updatedAt:
+          type: string
+        priority:
+          type: integer
+        expiryDate:
+          type: string
+        limitAmount:
+          type: number
+        active:
+          type: boolean
+        reasonCode:
+          type: string
+        customerId:
+          type: string
+        status:
+          type: string
+        riskBand:
+          type: string
+        createdAt:
+          type: string
+        channel:
+          type: string
+        currency:
+          type: string

@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: reporting-batch
+  version: 1.0.0
+paths:
+  /v1/reports:
+    post:
+      operationId: createReport
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Report'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Report:
+      type: object
+      properties:
+        id:
+          type: string
+        accountId:
+          type: string
+        reference:
+          type: string
+        region:
+          type: string
+        updatedAt:
+          type: string
+        amount:
+          type: number
+        dueDate:
+          type: string
+        score:
+          type: integer
+        expiryDate:
+          type: string
+        attempts:
+          type: integer
+        channel:
+          type: string
+        approvedBy:
+          type: string
+        productCode:
+          type: string
+        riskBand:
+          type: string
+        priority:
+          type: integer
+        ratePercent:
+          type: number
+        effectiveDate:
+          type: string
+        customerId:
+          type: string
+        term:
+          type: integer
+        reasonCode:
+          type: string
+        feeAmount:
+          type: number
+        limitAmount:
+          type: number
+        note:
+          type: string
+        createdAt:
+          type: string
+        active:
+          type: boolean
+        externalId:
+          type: string
+        currency:
+          type: string
+        status:
+          type: string
+        branchCode:
+          type: string

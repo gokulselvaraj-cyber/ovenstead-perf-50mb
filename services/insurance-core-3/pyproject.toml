@@ -1,0 +1,4 @@
+[project]
+name = "insurance-core-3"
+version = "1.2.0"
+requires-python = ">=3.12"

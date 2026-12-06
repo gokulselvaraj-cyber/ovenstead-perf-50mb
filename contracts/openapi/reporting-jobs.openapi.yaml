@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: reporting-jobs
+  version: 1.0.0
+paths:
+  /v1/extracts:
+    post:
+      operationId: createExtract
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Extract'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Extract:
+      type: object
+      properties:
+        id:
+          type: string
+        status:
+          type: string
+        ratePercent:
+          type: number
+        note:
+          type: string
+        limitAmount:
+          type: number
+        score:
+          type: integer
+        feeAmount:
+          type: number
+        effectiveDate:
+          type: string
+        dueDate:
+          type: string
+        attempts:
+          type: integer
+        priority:
+          type: integer
+        riskBand:
+          type: string
+        region:
+          type: string
+        active:
+          type: boolean
+        term:
+          type: integer
+        createdAt:
+          type: string
+        reasonCode:
+          type: string
+        currency:
+          type: string
+        customerId:
+          type: string
+        approvedBy:
+          type: string
+        productCode:
+          type: string
+        branchCode:
+          type: string
+        externalId:
+          type: string
+        channel:
+          type: string
+        accountId:
+          type: string
+        updatedAt:
+          type: string
+        expiryDate:
+          type: string
+        amount:
+          type: number
+        reference:
+          type: string

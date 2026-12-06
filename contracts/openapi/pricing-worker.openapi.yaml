@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: pricing-worker
+  version: 1.0.0
+paths:
+  /v1/price-books:
+    post:
+      operationId: createPriceBook
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PriceBook'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    PriceBook:
+      type: object
+      properties:
+        id:
+          type: string
+        term:
+          type: integer
+        branchCode:
+          type: string
+        feeAmount:
+          type: number
+        ratePercent:
+          type: number
+        externalId:
+          type: string
+        status:
+          type: string
+        reference:
+          type: string
+        approvedBy:
+          type: string
+        updatedAt:
+          type: string
+        note:
+          type: string
+        accountId:
+          type: string
+        dueDate:
+          type: string
+        effectiveDate:
+          type: string
+        score:
+          type: integer
+        amount:
+          type: number
+        priority:
+          type: integer
+        limitAmount:
+          type: number
+        channel:
+          type: string
+        createdAt:
+          type: string
+        expiryDate:
+          type: string
+        customerId:
+          type: string
+        active:
+          type: boolean
+        currency:
+          type: string
+        region:
+          type: string
+        reasonCode:
+          type: string
+        productCode:
+          type: string
+        attempts:
+          type: integer
+        riskBand:
+          type: string

@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: rewards-worker-2
+  version: 1.0.0
+paths:
+  /v1/reward-accounts:
+    post:
+      operationId: createRewardAccount
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RewardAccount'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    RewardAccount:
+      type: object
+      properties:
+        id:
+          type: string
+        priority:
+          type: integer
+        status:
+          type: string
+        active:
+          type: boolean
+        createdAt:
+          type: string
+        reference:
+          type: string
+        currency:
+          type: string
+        term:
+          type: integer
+        attempts:
+          type: integer
+        customerId:
+          type: string
+        reasonCode:
+          type: string
+        branchCode:
+          type: string
+        riskBand:
+          type: string
+        feeAmount:
+          type: number
+        limitAmount:
+          type: number
+        accountId:
+          type: string
+        amount:
+          type: number
+        expiryDate:
+          type: string
+        productCode:
+          type: string
+        externalId:
+          type: string
+        effectiveDate:
+          type: string
+        ratePercent:
+          type: number
+        score:
+          type: integer
+        updatedAt:
+          type: string
+        note:
+          type: string
+        channel:
+          type: string
+        dueDate:
+          type: string
+        approvedBy:
+          type: string
+        region:
+          type: string

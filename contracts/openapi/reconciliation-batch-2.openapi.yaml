@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: reconciliation-batch-2
+  version: 1.0.0
+paths:
+  /v1/match-groups:
+    post:
+      operationId: createMatchGroup
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/MatchGroup'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    MatchGroup:
+      type: object
+      properties:
+        id:
+          type: string
+        priority:
+          type: integer
+        note:
+          type: string
+        feeAmount:
+          type: number
+        updatedAt:
+          type: string
+        limitAmount:
+          type: number
+        dueDate:
+          type: string
+        productCode:
+          type: string
+        channel:
+          type: string
+        status:
+          type: string
+        customerId:
+          type: string
+        reasonCode:
+          type: string
+        active:
+          type: boolean
+        region:
+          type: string
+        approvedBy:
+          type: string
+        currency:
+          type: string
+        externalId:
+          type: string
+        createdAt:
+          type: string
+        accountId:
+          type: string
+        attempts:
+          type: integer
+        expiryDate:
+          type: string
+        score:
+          type: integer
+        effectiveDate:
+          type: string
+        amount:
+          type: number
+        riskBand:
+          type: string
+        branchCode:
+          type: string
+        reference:
+          type: string
+        term:
+          type: integer
+        ratePercent:
+          type: number

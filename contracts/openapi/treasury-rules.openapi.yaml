@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: treasury-rules
+  version: 1.0.0
+paths:
+  /v1/placements:
+    post:
+      operationId: createPlacement
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Placement'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Placement:
+      type: object
+      properties:
+        id:
+          type: string
+        customerId:
+          type: string
+        effectiveDate:
+          type: string
+        createdAt:
+          type: string
+        region:
+          type: string
+        branchCode:
+          type: string
+        externalId:
+          type: string
+        expiryDate:
+          type: string
+        status:
+          type: string
+        limitAmount:
+          type: number
+        accountId:
+          type: string
+        reference:
+          type: string
+        amount:
+          type: number
+        feeAmount:
+          type: number
+        channel:
+          type: string
+        updatedAt:
+          type: string
+        dueDate:
+          type: string
+        ratePercent:
+          type: number
+        currency:
+          type: string
+        priority:
+          type: integer
+        riskBand:
+          type: string
+        productCode:
+          type: string
+        score:
+          type: integer
+        note:
+          type: string
+        approvedBy:
+          type: string
+        reasonCode:
+          type: string
+        term:
+          type: integer
+        attempts:
+          type: integer
+        active:
+          type: boolean

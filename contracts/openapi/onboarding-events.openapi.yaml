@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: onboarding-events
+  version: 1.0.0
+paths:
+  /v1/invitations:
+    post:
+      operationId: createInvitation
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Invitation'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Invitation:
+      type: object
+      properties:
+        id:
+          type: string
+        amount:
+          type: number
+        priority:
+          type: integer
+        active:
+          type: boolean
+        reasonCode:
+          type: string
+        note:
+          type: string
+        customerId:
+          type: string
+        approvedBy:
+          type: string
+        score:
+          type: integer
+        expiryDate:
+          type: string
+        limitAmount:
+          type: number
+        region:
+          type: string
+        accountId:
+          type: string
+        branchCode:
+          type: string
+        attempts:
+          type: integer
+        channel:
+          type: string
+        ratePercent:
+          type: number
+        riskBand:
+          type: string
+        currency:
+          type: string
+        dueDate:
+          type: string
+        externalId:
+          type: string
+        term:
+          type: integer
+        status:
+          type: string
+        feeAmount:
+          type: number
+        reference:
+          type: string
+        effectiveDate:
+          type: string
+        productCode:
+          type: string
+        createdAt:
+          type: string
+        updatedAt:
+          type: string

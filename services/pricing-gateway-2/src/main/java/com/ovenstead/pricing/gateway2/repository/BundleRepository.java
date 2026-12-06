@@ -1,0 +1,32 @@
+package com.ovenstead.pricing.gateway2.repository;
+
+import com.ovenstead.pricing.gateway2.domain.Bundle;
+import java.math.BigDecimal;
+import java.time.LocalDate;
+import java.util.List;
+import java.util.Optional;
+
+public interface BundleRepository {
+
+    Optional<Bundle> findById(String id);
+
+    Bundle save(Bundle value);
+
+    List<Bundle> findByReasonCode(String reasonCode);
+    List<Bundle> findByCustomerId(String customerId);
+    List<Bundle> findByChannel(String channel);
+    List<Bundle> findByDueDate(LocalDate dueDate);
+    List<Bundle> findByExpiryDate(LocalDate expiryDate);
+    List<Bundle> findByNote(String note);
+    List<Bundle> findByCurrency(String currency);
+    List<Bundle> findByReference(String reference);
+    List<Bundle> findByEffectiveDate(LocalDate effectiveDate);
+    List<Bundle> findByExternalId(String externalId);
+    List<Bundle> findByAccountId(String accountId);
+    List<Bundle> findByBranchCode(String branchCode);
+    List<Bundle> findByStatus(String status);
+    List<Bundle> findByRiskBand(String riskBand);
+    List<Bundle> findByRegion(String region);
+    List<Bundle> findByApprovedBy(String approvedBy);
+    List<Bundle> findByProductCode(String productCode);
+}

@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: treasury-sync-3
+server:
+  port: 8080
+treasury:
+  page-size: 100

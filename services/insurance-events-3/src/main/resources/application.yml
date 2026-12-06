@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: insurance-events-3
+server:
+  port: 8080
+insurance:
+  page-size: 100

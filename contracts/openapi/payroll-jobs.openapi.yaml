@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: payroll-jobs
+  version: 1.0.0
+paths:
+  /v1/payslips:
+    post:
+      operationId: createPayslip
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Payslip'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Payslip:
+      type: object
+      properties:
+        id:
+          type: string
+        attempts:
+          type: integer
+        accountId:
+          type: string
+        region:
+          type: string
+        amount:
+          type: number
+        currency:
+          type: string
+        active:
+          type: boolean
+        branchCode:
+          type: string
+        customerId:
+          type: string
+        reference:
+          type: string
+        approvedBy:
+          type: string
+        dueDate:
+          type: string
+        expiryDate:
+          type: string
+        externalId:
+          type: string
+        reasonCode:
+          type: string
+        riskBand:
+          type: string
+        priority:
+          type: integer
+        term:
+          type: integer
+        feeAmount:
+          type: number
+        limitAmount:
+          type: number
+        ratePercent:
+          type: number
+        status:
+          type: string
+        score:
+          type: integer
+        channel:
+          type: string
+        effectiveDate:
+          type: string
+        note:
+          type: string
+        updatedAt:
+          type: string
+        createdAt:
+          type: string
+        productCode:
+          type: string

@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: rewards-admin
+  version: 1.0.0
+paths:
+  /v1/redemptions:
+    post:
+      operationId: createRedemption
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Redemption'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Redemption:
+      type: object
+      properties:
+        id:
+          type: string
+        riskBand:
+          type: string
+        updatedAt:
+          type: string
+        productCode:
+          type: string
+        status:
+          type: string
+        accountId:
+          type: string
+        priority:
+          type: integer
+        amount:
+          type: number
+        approvedBy:
+          type: string
+        reasonCode:
+          type: string
+        feeAmount:
+          type: number
+        branchCode:
+          type: string
+        attempts:
+          type: integer
+        score:
+          type: integer
+        effectiveDate:
+          type: string
+        channel:
+          type: string
+        dueDate:
+          type: string
+        createdAt:
+          type: string
+        externalId:
+          type: string
+        term:
+          type: integer
+        reference:
+          type: string
+        customerId:
+          type: string
+        expiryDate:
+          type: string
+        region:
+          type: string
+        active:
+          type: boolean
+        ratePercent:
+          type: number
+        currency:
+          type: string
+        limitAmount:
+          type: number
+        note:
+          type: string

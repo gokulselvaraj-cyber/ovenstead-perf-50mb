@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: rewards-store-2
+  version: 1.0.0
+paths:
+  /v1/partners:
+    post:
+      operationId: createPartner
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Partner'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Partner:
+      type: object
+      properties:
+        id:
+          type: string
+        channel:
+          type: string
+        note:
+          type: string
+        ratePercent:
+          type: number
+        customerId:
+          type: string
+        createdAt:
+          type: string
+        status:
+          type: string
+        priority:
+          type: integer
+        riskBand:
+          type: string
+        updatedAt:
+          type: string
+        effectiveDate:
+          type: string
+        attempts:
+          type: integer
+        accountId:
+          type: string
+        amount:
+          type: number
+        reasonCode:
+          type: string
+        branchCode:
+          type: string
+        term:
+          type: integer
+        score:
+          type: integer
+        currency:
+          type: string
+        feeAmount:
+          type: number
+        region:
+          type: string
+        productCode:
+          type: string
+        dueDate:
+          type: string
+        externalId:
+          type: string
+        approvedBy:
+          type: string
+        expiryDate:
+          type: string
+        active:
+          type: boolean
+        reference:
+          type: string
+        limitAmount:
+          type: number

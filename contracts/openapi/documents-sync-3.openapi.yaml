@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: documents-sync-3
+  version: 1.0.0
+paths:
+  /v1/documents:
+    post:
+      operationId: createDocument
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Document'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Document:
+      type: object
+      properties:
+        id:
+          type: string
+        currency:
+          type: string
+        note:
+          type: string
+        priority:
+          type: integer
+        expiryDate:
+          type: string
+        createdAt:
+          type: string
+        term:
+          type: integer
+        dueDate:
+          type: string
+        ratePercent:
+          type: number
+        riskBand:
+          type: string
+        externalId:
+          type: string
+        branchCode:
+          type: string
+        updatedAt:
+          type: string
+        score:
+          type: integer
+        amount:
+          type: number
+        feeAmount:
+          type: number
+        reference:
+          type: string
+        accountId:
+          type: string
+        channel:
+          type: string
+        reasonCode:
+          type: string
+        limitAmount:
+          type: number
+        productCode:
+          type: string
+        approvedBy:
+          type: string
+        effectiveDate:
+          type: string
+        region:
+          type: string
+        attempts:
+          type: integer
+        status:
+          type: string
+        customerId:
+          type: string
+        active:
+          type: boolean

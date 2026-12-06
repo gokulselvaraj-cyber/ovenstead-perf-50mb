@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: documents-gateway-2
+  version: 1.0.0
+paths:
+  /v1/documents:
+    post:
+      operationId: createDocument
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Document'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Document:
+      type: object
+      properties:
+        id:
+          type: string
+        accountId:
+          type: string
+        dueDate:
+          type: string
+        attempts:
+          type: integer
+        priority:
+          type: integer
+        note:
+          type: string
+        effectiveDate:
+          type: string
+        feeAmount:
+          type: number
+        limitAmount:
+          type: number
+        status:
+          type: string
+        active:
+          type: boolean
+        amount:
+          type: number
+        productCode:
+          type: string
+        updatedAt:
+          type: string
+        ratePercent:
+          type: number
+        currency:
+          type: string
+        customerId:
+          type: string
+        approvedBy:
+          type: string
+        reference:
+          type: string
+        score:
+          type: integer
+        branchCode:
+          type: string
+        term:
+          type: integer
+        region:
+          type: string
+        expiryDate:
+          type: string
+        riskBand:
+          type: string
+        channel:
+          type: string
+        reasonCode:
+          type: string
+        createdAt:
+          type: string
+        externalId:
+          type: string

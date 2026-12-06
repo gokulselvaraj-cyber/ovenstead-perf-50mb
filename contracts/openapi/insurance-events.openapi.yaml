@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: insurance-events
+  version: 1.0.0
+paths:
+  /v1/beneficiarys:
+    post:
+      operationId: createBeneficiary
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Beneficiary'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Beneficiary:
+      type: object
+      properties:
+        id:
+          type: string
+        branchCode:
+          type: string
+        active:
+          type: boolean
+        currency:
+          type: string
+        attempts:
+          type: integer
+        effectiveDate:
+          type: string
+        ratePercent:
+          type: number
+        reasonCode:
+          type: string
+        priority:
+          type: integer
+        approvedBy:
+          type: string
+        region:
+          type: string
+        accountId:
+          type: string
+        riskBand:
+          type: string
+        createdAt:
+          type: string
+        score:
+          type: integer
+        dueDate:
+          type: string
+        status:
+          type: string
+        amount:
+          type: number
+        productCode:
+          type: string
+        limitAmount:
+          type: number
+        reference:
+          type: string
+        expiryDate:
+          type: string
+        customerId:
+          type: string
+        note:
+          type: string
+        externalId:
+          type: string
+        channel:
+          type: string
+        term:
+          type: integer
+        updatedAt:
+          type: string
+        feeAmount:
+          type: number

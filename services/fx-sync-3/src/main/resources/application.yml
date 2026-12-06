@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: fx-sync-3
+server:
+  port: 8080
+fx:
+  page-size: 100

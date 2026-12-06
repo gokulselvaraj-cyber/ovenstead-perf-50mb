@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: rewards-jobs
+  version: 1.0.0
+paths:
+  /v1/offers:
+    post:
+      operationId: createOffer
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Offer'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Offer:
+      type: object
+      properties:
+        id:
+          type: string
+        amount:
+          type: number
+        riskBand:
+          type: string
+        active:
+          type: boolean
+        dueDate:
+          type: string
+        externalId:
+          type: string
+        region:
+          type: string
+        branchCode:
+          type: string
+        term:
+          type: integer
+        reference:
+          type: string
+        limitAmount:
+          type: number
+        feeAmount:
+          type: number
+        priority:
+          type: integer
+        ratePercent:
+          type: number
+        note:
+          type: string
+        effectiveDate:
+          type: string
+        accountId:
+          type: string
+        currency:
+          type: string
+        channel:
+          type: string
+        productCode:
+          type: string
+        approvedBy:
+          type: string
+        createdAt:
+          type: string
+        updatedAt:
+          type: string
+        attempts:
+          type: integer
+        score:
+          type: integer
+        expiryDate:
+          type: string
+        reasonCode:
+          type: string
+        status:
+          type: string
+        customerId:
+          type: string

@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: reporting-worker-2
+  version: 1.0.0
+paths:
+  /v1/reports:
+    post:
+      operationId: createReport
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Report'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Report:
+      type: object
+      properties:
+        id:
+          type: string
+        priority:
+          type: integer
+        customerId:
+          type: string
+        productCode:
+          type: string
+        dueDate:
+          type: string
+        currency:
+          type: string
+        region:
+          type: string
+        externalId:
+          type: string
+        score:
+          type: integer
+        branchCode:
+          type: string
+        attempts:
+          type: integer
+        accountId:
+          type: string
+        amount:
+          type: number
+        note:
+          type: string
+        effectiveDate:
+          type: string
+        updatedAt:
+          type: string
+        riskBand:
+          type: string
+        status:
+          type: string
+        reasonCode:
+          type: string
+        ratePercent:
+          type: number
+        limitAmount:
+          type: number
+        feeAmount:
+          type: number
+        term:
+          type: integer
+        expiryDate:
+          type: string
+        approvedBy:
+          type: string
+        active:
+          type: boolean
+        channel:
+          type: string
+        createdAt:
+          type: string
+        reference:
+          type: string

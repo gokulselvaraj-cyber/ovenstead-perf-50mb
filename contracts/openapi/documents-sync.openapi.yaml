@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: documents-sync
+  version: 1.0.0
+paths:
+  /v1/templates:
+    post:
+      operationId: createTemplate
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Template'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Template:
+      type: object
+      properties:
+        id:
+          type: string
+        effectiveDate:
+          type: string
+        score:
+          type: integer
+        priority:
+          type: integer
+        term:
+          type: integer
+        active:
+          type: boolean
+        approvedBy:
+          type: string
+        region:
+          type: string
+        reference:
+          type: string
+        status:
+          type: string
+        note:
+          type: string
+        amount:
+          type: number
+        expiryDate:
+          type: string
+        riskBand:
+          type: string
+        externalId:
+          type: string
+        productCode:
+          type: string
+        accountId:
+          type: string
+        attempts:
+          type: integer
+        updatedAt:
+          type: string
+        ratePercent:
+          type: number
+        customerId:
+          type: string
+        createdAt:
+          type: string
+        limitAmount:
+          type: number
+        currency:
+          type: string
+        dueDate:
+          type: string
+        channel:
+          type: string
+        reasonCode:
+          type: string
+        branchCode:
+          type: string
+        feeAmount:
+          type: number

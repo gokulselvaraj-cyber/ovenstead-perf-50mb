@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fx-jobs-2
+  version: 1.0.0
+paths:
+  /v1/confirmations:
+    post:
+      operationId: createConfirmation
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Confirmation'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Confirmation:
+      type: object
+      properties:
+        id:
+          type: string
+        limitAmount:
+          type: number
+        currency:
+          type: string
+        externalId:
+          type: string
+        score:
+          type: integer
+        ratePercent:
+          type: number
+        approvedBy:
+          type: string
+        dueDate:
+          type: string
+        riskBand:
+          type: string
+        amount:
+          type: number
+        accountId:
+          type: string
+        branchCode:
+          type: string
+        reasonCode:
+          type: string
+        productCode:
+          type: string
+        priority:
+          type: integer
+        customerId:
+          type: string
+        attempts:
+          type: integer
+        active:
+          type: boolean
+        note:
+          type: string
+        term:
+          type: integer
+        channel:
+          type: string
+        createdAt:
+          type: string
+        expiryDate:
+          type: string
+        feeAmount:
+          type: number
+        status:
+          type: string
+        updatedAt:
+          type: string
+        effectiveDate:
+          type: string
+        reference:
+          type: string
+        region:
+          type: string

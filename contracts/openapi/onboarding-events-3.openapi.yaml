@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: onboarding-events-3
+  version: 1.0.0
+paths:
+  /v1/applicants:
+    post:
+      operationId: createApplicant
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Applicant'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Applicant:
+      type: object
+      properties:
+        id:
+          type: string
+        status:
+          type: string
+        channel:
+          type: string
+        externalId:
+          type: string
+        updatedAt:
+          type: string
+        branchCode:
+          type: string
+        amount:
+          type: number
+        createdAt:
+          type: string
+        expiryDate:
+          type: string
+        approvedBy:
+          type: string
+        term:
+          type: integer
+        reasonCode:
+          type: string
+        feeAmount:
+          type: number
+        limitAmount:
+          type: number
+        reference:
+          type: string
+        ratePercent:
+          type: number
+        riskBand:
+          type: string
+        active:
+          type: boolean
+        currency:
+          type: string
+        score:
+          type: integer
+        region:
+          type: string
+        note:
+          type: string
+        customerId:
+          type: string
+        attempts:
+          type: integer
+        dueDate:
+          type: string
+        productCode:
+          type: string
+        priority:
+          type: integer
+        effectiveDate:
+          type: string
+        accountId:
+          type: string

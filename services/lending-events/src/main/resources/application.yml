@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: lending-events
+server:
+  port: 8080
+lending:
+  page-size: 100

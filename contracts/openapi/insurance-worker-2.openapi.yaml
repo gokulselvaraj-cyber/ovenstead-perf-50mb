@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: insurance-worker-2
+  version: 1.0.0
+paths:
+  /v1/beneficiarys:
+    post:
+      operationId: createBeneficiary
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Beneficiary'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Beneficiary:
+      type: object
+      properties:
+        id:
+          type: string
+        updatedAt:
+          type: string
+        limitAmount:
+          type: number
+        externalId:
+          type: string
+        expiryDate:
+          type: string
+        active:
+          type: boolean
+        approvedBy:
+          type: string
+        attempts:
+          type: integer
+        dueDate:
+          type: string
+        priority:
+          type: integer
+        customerId:
+          type: string
+        effectiveDate:
+          type: string
+        reference:
+          type: string
+        feeAmount:
+          type: number
+        term:
+          type: integer
+        reasonCode:
+          type: string
+        score:
+          type: integer
+        note:
+          type: string
+        branchCode:
+          type: string
+        ratePercent:
+          type: number
+        region:
+          type: string
+        accountId:
+          type: string
+        productCode:
+          type: string
+        amount:
+          type: number
+        riskBand:
+          type: string
+        currency:
+          type: string
+        createdAt:
+          type: string
+        channel:
+          type: string
+        status:
+          type: string

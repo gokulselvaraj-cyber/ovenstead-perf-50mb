@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: savings-events
+  version: 1.0.0
+paths:
+  /v1/rate-changes:
+    post:
+      operationId: createRateChange
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RateChange'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    RateChange:
+      type: object
+      properties:
+        id:
+          type: string
+        status:
+          type: string
+        ratePercent:
+          type: number
+        dueDate:
+          type: string
+        attempts:
+          type: integer
+        amount:
+          type: number
+        channel:
+          type: string
+        term:
+          type: integer
+        reference:
+          type: string
+        accountId:
+          type: string
+        region:
+          type: string
+        riskBand:
+          type: string
+        createdAt:
+          type: string
+        customerId:
+          type: string
+        updatedAt:
+          type: string
+        reasonCode:
+          type: string
+        limitAmount:
+          type: number
+        score:
+          type: integer
+        active:
+          type: boolean
+        currency:
+          type: string
+        approvedBy:
+          type: string
+        note:
+          type: string
+        effectiveDate:
+          type: string
+        externalId:
+          type: string
+        expiryDate:
+          type: string
+        productCode:
+          type: string
+        branchCode:
+          type: string
+        priority:
+          type: integer
+        feeAmount:
+          type: number

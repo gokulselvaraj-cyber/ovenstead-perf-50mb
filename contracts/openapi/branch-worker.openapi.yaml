@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: branch-worker
+  version: 1.0.0
+paths:
+  /v1/appointments:
+    post:
+      operationId: createAppointment
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Appointment'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Appointment:
+      type: object
+      properties:
+        id:
+          type: string
+        updatedAt:
+          type: string
+        expiryDate:
+          type: string
+        region:
+          type: string
+        customerId:
+          type: string
+        ratePercent:
+          type: number
+        externalId:
+          type: string
+        active:
+          type: boolean
+        approvedBy:
+          type: string
+        score:
+          type: integer
+        amount:
+          type: number
+        limitAmount:
+          type: number
+        note:
+          type: string
+        priority:
+          type: integer
+        term:
+          type: integer
+        feeAmount:
+          type: number
+        channel:
+          type: string
+        riskBand:
+          type: string
+        branchCode:
+          type: string
+        reasonCode:
+          type: string
+        effectiveDate:
+          type: string
+        productCode:
+          type: string
+        reference:
+          type: string
+        accountId:
+          type: string
+        dueDate:
+          type: string
+        createdAt:
+          type: string
+        attempts:
+          type: integer
+        currency:
+          type: string
+        status:
+          type: string

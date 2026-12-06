@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: branch-batch-2
+  version: 1.0.0
+paths:
+  /v1/queues:
+    post:
+      operationId: createQueue
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Queue'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Queue:
+      type: object
+      properties:
+        id:
+          type: string
+        region:
+          type: string
+        note:
+          type: string
+        active:
+          type: boolean
+        feeAmount:
+          type: number
+        customerId:
+          type: string
+        updatedAt:
+          type: string
+        riskBand:
+          type: string
+        ratePercent:
+          type: number
+        accountId:
+          type: string
+        dueDate:
+          type: string
+        reasonCode:
+          type: string
+        externalId:
+          type: string
+        term:
+          type: integer
+        currency:
+          type: string
+        effectiveDate:
+          type: string
+        productCode:
+          type: string
+        expiryDate:
+          type: string
+        approvedBy:
+          type: string
+        limitAmount:
+          type: number
+        attempts:
+          type: integer
+        channel:
+          type: string
+        branchCode:
+          type: string
+        amount:
+          type: number
+        status:
+          type: string
+        createdAt:
+          type: string
+        reference:
+          type: string
+        priority:
+          type: integer
+        score:
+          type: integer

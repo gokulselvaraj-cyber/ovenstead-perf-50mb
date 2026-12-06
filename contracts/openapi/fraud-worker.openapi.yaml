@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: fraud-worker
+  version: 1.0.0
+paths:
+  /v1/risk-scores:
+    post:
+      operationId: createRiskScore
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RiskScore'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    RiskScore:
+      type: object
+      properties:
+        id:
+          type: string
+        currency:
+          type: string
+        branchCode:
+          type: string
+        priority:
+          type: integer
+        limitAmount:
+          type: number
+        updatedAt:
+          type: string
+        effectiveDate:
+          type: string
+        attempts:
+          type: integer
+        score:
+          type: integer
+        term:
+          type: integer
+        note:
+          type: string
+        approvedBy:
+          type: string
+        riskBand:
+          type: string
+        active:
+          type: boolean
+        amount:
+          type: number
+        status:
+          type: string
+        region:
+          type: string
+        channel:
+          type: string
+        accountId:
+          type: string
+        expiryDate:
+          type: string
+        feeAmount:
+          type: number
+        reference:
+          type: string
+        reasonCode:
+          type: string
+        createdAt:
+          type: string
+        dueDate:
+          type: string
+        productCode:
+          type: string
+        customerId:
+          type: string
+        ratePercent:
+          type: number
+        externalId:
+          type: string

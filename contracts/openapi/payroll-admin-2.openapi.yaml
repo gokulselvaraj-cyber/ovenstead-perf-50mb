@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: payroll-admin-2
+  version: 1.0.0
+paths:
+  /v1/employers:
+    post:
+      operationId: createEmployer
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Employer'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Employer:
+      type: object
+      properties:
+        id:
+          type: string
+        attempts:
+          type: integer
+        priority:
+          type: integer
+        productCode:
+          type: string
+        channel:
+          type: string
+        branchCode:
+          type: string
+        riskBand:
+          type: string
+        region:
+          type: string
+        updatedAt:
+          type: string
+        status:
+          type: string
+        reasonCode:
+          type: string
+        expiryDate:
+          type: string
+        accountId:
+          type: string
+        feeAmount:
+          type: number
+        customerId:
+          type: string
+        score:
+          type: integer
+        term:
+          type: integer
+        ratePercent:
+          type: number
+        active:
+          type: boolean
+        effectiveDate:
+          type: string
+        externalId:
+          type: string
+        reference:
+          type: string
+        amount:
+          type: number
+        createdAt:
+          type: string
+        currency:
+          type: string
+        dueDate:
+          type: string
+        note:
+          type: string
+        approvedBy:
+          type: string
+        limitAmount:
+          type: number

@@ -1,0 +1,4 @@
+[project]
+name = "lending-worker-2"
+version = "1.19.0"
+requires-python = ">=3.12"

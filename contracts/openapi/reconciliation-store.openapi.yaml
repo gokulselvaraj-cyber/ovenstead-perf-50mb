@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: reconciliation-store
+  version: 1.0.0
+paths:
+  /v1/recon-breaks:
+    post:
+      operationId: createReconBreak
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ReconBreak'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    ReconBreak:
+      type: object
+      properties:
+        id:
+          type: string
+        branchCode:
+          type: string
+        externalId:
+          type: string
+        limitAmount:
+          type: number
+        currency:
+          type: string
+        amount:
+          type: number
+        productCode:
+          type: string
+        reference:
+          type: string
+        active:
+          type: boolean
+        riskBand:
+          type: string
+        term:
+          type: integer
+        channel:
+          type: string
+        status:
+          type: string
+        feeAmount:
+          type: number
+        priority:
+          type: integer
+        score:
+          type: integer
+        effectiveDate:
+          type: string
+        region:
+          type: string
+        accountId:
+          type: string
+        expiryDate:
+          type: string
+        reasonCode:
+          type: string
+        note:
+          type: string
+        ratePercent:
+          type: number
+        dueDate:
+          type: string
+        createdAt:
+          type: string
+        attempts:
+          type: integer
+        approvedBy:
+          type: string
+        customerId:
+          type: string
+        updatedAt:
+          type: string
